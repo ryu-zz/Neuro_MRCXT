@@ -1,0 +1,25 @@
+{
+  "created": "2026-11-30 09:21:14",
+  "selection_data": "validation only",
+  "test_sets_opened": false,
+  "selected": "E2 SegResNet DiceBCE",
+  "reason": {
+    "E2_minus_E0_mean_Dice": 0.0503,
+    "paired_bootstrap_95CI": [
+      0.0388,
+      0.0628
+    ],
+    "per_region_improvements": {
+      "WT": 0.032,
+      "TC": 0.062,
+      "ET": 0.057
+    },
+    "small_WT_improvement": 0.094,
+    "ET_1_10mL_improvement": 0.146
+  },
+  "rule_check": {
+    "improvement_ge_0.01": true,
+    "no_region_drop_gt_0.02": true
+  },
+  "next": "replicate selected E2 with seeds 43 and 44; combine seeds 42,43,44 on validation"
+}

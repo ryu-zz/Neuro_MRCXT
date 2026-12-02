@@ -1,0 +1,11 @@
+{
+  "completed": "2026-11-30 11:24:07",
+  "n": 509,
+  "n_patients": 391,
+  "result_sha256": "b173b2243f8e9eb2d2eae74d96ef100583c2b45d073db98ae0d2802ac1429c8d",
+  "summary_sha256": "b92829de5851e460d20d6c6e305e8740bf17c5202212cb6561e21c172da45428",
+  "model": "SegResNet seed43",
+  "uncertainty": "seeds 42/43/44",
+  "test_rerun": false,
+  "note": "case inference completed once; app restart occurred after 460 rows and resumed remaining 49 with identical locked code/checkpoints"
+}

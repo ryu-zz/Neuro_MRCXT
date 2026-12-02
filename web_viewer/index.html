@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neuro MRXCT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="title">Neuro MRXCT</div>
+  <div id="status-badge" class="badge">불러오는 중</div>
+</header>
+<main>
+  <aside id="left">
+    <section>
+      <h3>환자 <button id="upload-open" class="mini right" hidden>＋ MR 업로드</button></h3>
+      <select id="case-select"></select>
+      <div id="case-reason" class="muted small"></div>
+    </section>
+    <section>
+      <h3>시리즈</h3>
+      <div class="seg" id="mode-group">
+        <button data-mode="mr" class="on">MR</button>
+        <button data-mode="ct">sCT</button>
+        <button data-mode="fuse">Fusion</button>
+      </div>
+      <div id="mr-row" class="row">
+        <div class="seg" id="bg-group">
+          <button data-bg="t1c" class="on">T1 Gd</button>
+          <button data-bg="t1n">T1</button>
+          <button data-bg="t2">T2</button>
+          <button data-bg="flair">FLAIR</button>
+        </div>
+      </div>
+      <div id="ct-row" class="row" hidden>
+        <div class="seg" id="win-group">
+          <button data-win="brain" class="on">Brain W80/L40</button>
+          <button data-win="wide">Soft W400/L40</button>
+        </div>
+      </div>
+      <label id="lens-row" hidden>Fusion 창 크기 <input type="range" id="lens-size" min="80" max="420" step="10" value="220"></label>
+      <div id="mode-note" class="muted small"></div>
+    </section>
+    <section>
+      <h3>오버레이</h3>
+      <div class="seg research" id="source-group">
+        <button data-source="ai" class="on">AI</button>
+        <button data-source="gt">정답</button>
+        <button data-source="diff">차이</button>
+      </div>
+      <div id="tumor-legend" class="legend"></div>
+      <label class="check"><input type="checkbox" id="show-margin"> TC 마진 5 · 10 · 20 mm</label>
+      <div id="margin-legend" class="legend" hidden></div>
+      <label class="check"><input type="checkbox" id="show-unc"> AI 불확실 영역</label>
+      <div id="unc-legend" class="legend" hidden></div>
+    </section>
+    <section>
+      <h3>레이아웃</h3>
+      <div class="seg" id="layout-group">
+        <button data-layout="quad" class="on">MPR 4분할</button>
+        <button data-layout="axial">Axial 단독</button>
+      </div>
+      <label>종양 불투명도 <input type="range" id="op-tumor" min="0" max="1" step="0.05" value="0.6"></label>
+      <label>구조 불투명도 <input type="range" id="op-anat" min="0" max="1" step="0.05" value="0.45"></label>
+      <label>3D 투과도 <input type="range" id="op-xray" min="0" max="1" step="0.05" value="0.6"></label>
+      <div class="seg" id="view-group">
+        <button data-az="180" data-el="0">Coronal</button>
+        <button data-az="90" data-el="0">Sagittal</button>
+        <button data-az="180" data-el="89">Axial</button>
+        <button id="clip-btn">Clip</button>
+      </div>
+    </section>
+    <section class="grow">
+      <h3>해부 구조 (Atlas) <span class="cols"><span>2D</span><span>3D</span></span></h3>
+      <div id="structure-list"></div>
+    </section>
+  </aside>
+
+  <div id="center">
+    <canvas id="gl"></canvas>
+    <canvas id="gl-lens"></canvas>
+    <div id="lens-frame" hidden><span>sCT</span></div>
+    <div id="mode-tag" hidden></div>
+    <div id="cursor-info">영상을 클릭하면 위치 정보가 표시됩니다</div>
+  </div>
+
+  <aside id="right">
+    <section>
+      <h3>병변 요약</h3>
+      <div id="review-alert" class="alert" hidden></div>
+      <div id="summary"></div>
+    </section>
+    <section>
+      <h3>OAR 근접도 <span class="muted small">최소 거리 mm</span></h3>
+      <table id="nearby-table"></table>
+    </section>
+    <section>
+      <h3>RT 계획 참고 <span class="muted small">TC 등방성 마진</span></h3>
+      <table id="margin-table"></table>
+      <div class="muted small note">참고용 미리보기입니다. 표적과 마진은 담당의가 결정합니다.</div>
+    </section>
+    <section>
+      <h3>병변 목록</h3>
+      <div id="lesion-list"></div>
+    </section>
+    <section id="followup" hidden>
+      <h3>동일 환자 타 검사</h3>
+      <div id="followup-body"></div>
+    </section>
+    <section>
+      <div class="seg">
+        <button id="copy-btn">소견 복사</button>
+        <button id="print-btn">인쇄</button>
+      </div>
+    </section>
+    <section class="research">
+      <h3>연구용 · 모델 정보</h3>
+      <div id="review"></div>
+      <table id="volume-table"></table>
+      <table id="metric-table"></table>
+      <div id="ct-info" class="small"></div>
+    </section>
+  </aside>
+</main>
+<footer id="footer"></footer>
+
+<div id="upload-modal" class="modal" hidden>
+  <div class="modal-box">
+    <h3>MR 업로드</h3>
+    <div class="muted small">두개골 제거 · 시리즈 간 정합이 끝난 NIfTI 4개 (BraTS 형식, 1 mm)</div>
+    <form id="upload-form">
+      <label>환자 ID <input type="text" name="patient_id" required pattern="[A-Za-z0-9_\-]+" placeholder="예: P0001"></label>
+      <label>T1 <input type="file" name="t1" accept=".nii,.nii.gz,.gz" required></label>
+      <label>T1 Gd <input type="file" name="t1gd" accept=".nii,.nii.gz,.gz" required></label>
+      <label>T2 <input type="file" name="t2" accept=".nii,.nii.gz,.gz" required></label>
+      <label>FLAIR <input type="file" name="flair" accept=".nii,.nii.gz,.gz" required></label>
+      <ol id="upload-steps"></ol>
+      <div id="upload-msg" class="small"></div>
+      <div class="seg">
+        <button type="button" id="upload-cancel">닫기</button>
+        <button type="submit" id="upload-submit" class="on">분석 시작</button>
+      </div>
+    </form>
+  </div>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

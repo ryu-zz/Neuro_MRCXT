@@ -1,0 +1,12 @@
+{
+  "created": "2026-12-01 15:12:14",
+  "data": "SynthRAD2023 Task1 brain train (Zenodo 7260705)",
+  "centers_used": "B, C (조영 T1). A는 조영제 없음이라 제외",
+  "split": "B: train 50 / val 10 (seed 42), C: test_external 전부",
+  "input": "HD-BET 두개골 제거 후 조영 T1, 뇌 마스크 안 z-score",
+  "target": "같은 마스크 안의 CT (HU, -1024~3071로 자름)",
+  "metrics": "뇌 마스크 안 MAE(HU), PSNR(data range 4095), SSIM — 환자 단위 평균과 bootstrap 95% CI",
+  "baseline": "학습셋 뇌 평균 HU 하나로 모든 복셀을 채운 값의 MAE",
+  "test_policy": "병원 C는 모델을 정한 뒤 한 번만 평가",
+  "split_sha256": "a1a62a610351c33b746b4c6b1100811db473f437dc9d9529be8c5bd7f4887e06"
+}

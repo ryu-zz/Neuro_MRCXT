@@ -1,0 +1,1252 @@
+case_id,patient,timepoint,site,cohort,wt_ml,split
+BraTS-GLI-00000-000,00000,000,18,Private Collection,57.305,test_external
+BraTS-GLI-00002-000,00002,000,18,Private Collection,190.594,test_external
+BraTS-GLI-00003-000,00003,000,18,Private Collection,99.239,test_external
+BraTS-GLI-00005-000,00005,000,18,Private Collection,124.783,test_external
+BraTS-GLI-00006-000,00006,000,18,Private Collection,137.911,test_external
+BraTS-GLI-00008-000,00008,000,18,Private Collection,18.462,test_external
+BraTS-GLI-00008-001,00008,001,18,Private Collection,15.526,test_external
+BraTS-GLI-00009-000,00009,000,18,Private Collection,27.453,test_external
+BraTS-GLI-00009-001,00009,001,18,Private Collection,27.091,test_external
+BraTS-GLI-00011-000,00011,000,18,Private Collection,70.184,test_external
+BraTS-GLI-00012-000,00012,000,18,Private Collection,263.809,test_external
+BraTS-GLI-00014-000,00014,000,18,Private Collection,38.358,test_external
+BraTS-GLI-00014-001,00014,001,18,Private Collection,38.6,test_external
+BraTS-GLI-00016-000,00016,000,18,Private Collection,74.546,test_external
+BraTS-GLI-00016-001,00016,001,18,Private Collection,71.716,test_external
+BraTS-GLI-00017-000,00017,000,18,Private Collection,99.385,test_external
+BraTS-GLI-00017-001,00017,001,18,Private Collection,66.343,test_external
+BraTS-GLI-00018-000,00018,000,18,Private Collection,160.203,test_external
+BraTS-GLI-00019-000,00019,000,18,Private Collection,142.997,test_external
+BraTS-GLI-00020-000,00020,000,18,Private Collection,59.921,test_external
+BraTS-GLI-00020-001,00020,001,18,Private Collection,48.705,test_external
+BraTS-GLI-00021-000,00021,000,18,Private Collection,89.26,test_external
+BraTS-GLI-00021-001,00021,001,18,Private Collection,130.905,test_external
+BraTS-GLI-00022-000,00022,000,18,Private Collection,112.949,test_external
+BraTS-GLI-00022-001,00022,001,18,Private Collection,96.17,test_external
+BraTS-GLI-00024-000,00024,000,18,Private Collection,101.451,test_external
+BraTS-GLI-00024-001,00024,001,18,Private Collection,75.168,test_external
+BraTS-GLI-00025-000,00025,000,18,Private Collection,30.557,test_external
+BraTS-GLI-00026-000,00026,000,18,Private Collection,71.556,test_external
+BraTS-GLI-00028-000,00028,000,18,Private Collection,21.245,test_external
+BraTS-GLI-00030-000,00030,000,18,Private Collection,117.996,test_external
+BraTS-GLI-00031-000,00031,000,18,Private Collection,212.996,test_external
+BraTS-GLI-00031-001,00031,001,18,Private Collection,222.78,test_external
+BraTS-GLI-00032-000,00032,000,18,Private Collection,88.373,test_external
+BraTS-GLI-00032-001,00032,001,18,Private Collection,122.552,test_external
+BraTS-GLI-00033-000,00033,000,18,Private Collection,163.81,test_external
+BraTS-GLI-00035-000,00035,000,18,Private Collection,38.022,test_external
+BraTS-GLI-00036-000,00036,000,18,Private Collection,157.005,test_external
+BraTS-GLI-00036-001,00036,001,18,Private Collection,176.771,test_external
+BraTS-GLI-00043-000,00043,000,18,Private Collection,98.719,test_external
+BraTS-GLI-00044-000,00044,000,18,Private Collection,16.636,test_external
+BraTS-GLI-00045-000,00045,000,18,Private Collection,34.19,test_external
+BraTS-GLI-00045-001,00045,001,18,Private Collection,22.643,test_external
+BraTS-GLI-00046-000,00046,000,18,Private Collection,33.792,test_external
+BraTS-GLI-00048-000,00048,000,18,Private Collection,84.681,test_external
+BraTS-GLI-00048-001,00048,001,18,Private Collection,18.958,test_external
+BraTS-GLI-00049-000,00049,000,18,Private Collection,119.424,test_external
+BraTS-GLI-00051-000,00051,000,18,Private Collection,108.726,test_external
+BraTS-GLI-00052-000,00052,000,18,Private Collection,164.216,test_external
+BraTS-GLI-00053-000,00053,000,18,Private Collection,131.65,test_external
+BraTS-GLI-00053-001,00053,001,18,Private Collection,138.82,test_external
+BraTS-GLI-00054-000,00054,000,18,Private Collection,100.486,test_external
+BraTS-GLI-00056-000,00056,000,18,Private Collection,104.443,test_external
+BraTS-GLI-00056-001,00056,001,18,Private Collection,103.998,test_external
+BraTS-GLI-00058-000,00058,000,18,Private Collection,27.41,test_external
+BraTS-GLI-00058-001,00058,001,18,Private Collection,51.158,test_external
+BraTS-GLI-00059-000,00059,000,18,Private Collection,119.934,test_external
+BraTS-GLI-00059-001,00059,001,18,Private Collection,45.184,test_external
+BraTS-GLI-00060-000,00060,000,18,Private Collection,240.373,test_external
+BraTS-GLI-00061-000,00061,000,18,Private Collection,19.464,test_external
+BraTS-GLI-00061-001,00061,001,18,Private Collection,41.8,test_external
+BraTS-GLI-00062-000,00062,000,18,Private Collection,124.308,test_external
+BraTS-GLI-00063-000,00063,000,18,Private Collection,24.738,test_external
+BraTS-GLI-00064-000,00064,000,18,Private Collection,101.426,test_external
+BraTS-GLI-00066-000,00066,000,18,Private Collection,38.714,test_external
+BraTS-GLI-00068-000,00068,000,18,Private Collection,110.08,test_external
+BraTS-GLI-00070-000,00070,000,18,Private Collection,156.721,test_external
+BraTS-GLI-00071-000,00071,000,18,Private Collection,92.002,test_external
+BraTS-GLI-00072-000,00072,000,18,Private Collection,74.301,test_external
+BraTS-GLI-00072-001,00072,001,18,Private Collection,26.964,test_external
+BraTS-GLI-00074-000,00074,000,18,Private Collection,181.624,test_external
+BraTS-GLI-00077-000,00077,000,18,Private Collection,197.218,test_external
+BraTS-GLI-00078-000,00078,000,18,Private Collection,68.098,test_external
+BraTS-GLI-00081-000,00081,000,18,Private Collection,79.806,test_external
+BraTS-GLI-00084-000,00084,000,18,Private Collection,67.07,test_external
+BraTS-GLI-00084-001,00084,001,18,Private Collection,51.787,test_external
+BraTS-GLI-00085-000,00085,000,18,Private Collection,77.413,test_external
+BraTS-GLI-00087-000,00087,000,18,Private Collection,117.717,test_external
+BraTS-GLI-00087-001,00087,001,18,Private Collection,87.543,test_external
+BraTS-GLI-00088-000,00088,000,18,Private Collection,125.245,test_external
+BraTS-GLI-00088-001,00088,001,18,Private Collection,126.723,test_external
+BraTS-GLI-00089-000,00089,000,18,Private Collection,35.086,test_external
+BraTS-GLI-00090-000,00090,000,18,Private Collection,97.635,test_external
+BraTS-GLI-00090-001,00090,001,18,Private Collection,116.253,test_external
+BraTS-GLI-00094-000,00094,000,18,Private Collection,162.4,test_external
+BraTS-GLI-00095-000,00095,000,18,Private Collection,236.428,test_external
+BraTS-GLI-00095-001,00095,001,18,Private Collection,242.338,test_external
+BraTS-GLI-00096-000,00096,000,18,Private Collection,119.315,test_external
+BraTS-GLI-00096-001,00096,001,18,Private Collection,97.764,test_external
+BraTS-GLI-00097-000,00097,000,18,Private Collection,41.919,test_external
+BraTS-GLI-00097-001,00097,001,18,Private Collection,23.668,test_external
+BraTS-GLI-00098-000,00098,000,18,Private Collection,66.169,test_external
+BraTS-GLI-00098-001,00098,001,18,Private Collection,157.41,test_external
+BraTS-GLI-00099-000,00099,000,18,Private Collection,83.944,test_external
+BraTS-GLI-00099-001,00099,001,18,Private Collection,97.77,test_external
+BraTS-GLI-00100-000,00100,000,5,TCGA-GBM,95.391,train
+BraTS-GLI-00101-000,00101,000,20,CPTAC-GBM,58.948,train
+BraTS-GLI-00102-000,00102,000,5,TCGA-GBM,12.952,train
+BraTS-GLI-00103-000,00103,000,18,Private Collection,225.535,test_external
+BraTS-GLI-00104-000,00104,000,8,TCGA-GBM,74.986,train
+BraTS-GLI-00105-000,00105,000,6,TCGA-GBM,166.14,test_internal
+BraTS-GLI-00106-000,00106,000,10,TCGA-GBM,227.126,train
+BraTS-GLI-00107-000,00107,000,11,TCGA-GBM,82.921,train
+BraTS-GLI-00108-000,00108,000,11,TCGA-GBM,73.791,val
+BraTS-GLI-00109-000,00109,000,5,TCGA-GBM,134.271,train
+BraTS-GLI-00110-000,00110,000,8,TCGA-GBM,90.74,val
+BraTS-GLI-00111-000,00111,000,10,TCGA-GBM,168.746,train
+BraTS-GLI-00112-000,00112,000,8,TCGA-GBM,91.751,train
+BraTS-GLI-00113-000,00113,000,5,TCGA-GBM,38.314,test_internal
+BraTS-GLI-00115-000,00115,000,16,IvyGAP,84.845,val
+BraTS-GLI-00116-000,00116,000,9,TCGA-GBM,169.918,train
+BraTS-GLI-00117-000,00117,000,10,TCGA-GBM,75.085,train
+BraTS-GLI-00118-000,00118,000,22,Private Collection,147.09,train
+BraTS-GLI-00120-000,00120,000,6,TCGA-GBM,91.56,train
+BraTS-GLI-00121-000,00121,000,6,TCGA-GBM,66.816,val
+BraTS-GLI-00122-000,00122,000,11,TCGA-GBM,43.881,train
+BraTS-GLI-00123-000,00123,000,5,TCGA-GBM,222.999,train
+BraTS-GLI-00124-000,00124,000,10,TCGA-GBM,176.056,test_internal
+BraTS-GLI-00126-000,00126,000,22,Private Collection,154.557,train
+BraTS-GLI-00127-000,00127,000,20,CPTAC-GBM,118.171,val
+BraTS-GLI-00128-000,00128,000,8,TCGA-GBM,132.171,train
+BraTS-GLI-00130-000,00130,000,10,TCGA-GBM,149.604,val
+BraTS-GLI-00131-000,00131,000,1,Private Collection,103.496,train
+BraTS-GLI-00132-000,00132,000,6,TCGA-GBM,129.841,test_internal
+BraTS-GLI-00133-000,00133,000,6,TCGA-GBM,80.218,train
+BraTS-GLI-00134-000,00134,000,9,TCGA-GBM,157.749,train
+BraTS-GLI-00136-000,00136,000,6,TCGA-GBM,57.168,test_internal
+BraTS-GLI-00137-000,00137,000,6,TCGA-GBM,186.261,train
+BraTS-GLI-00138-000,00138,000,10,TCGA-GBM,154.118,train
+BraTS-GLI-00139-000,00139,000,5,TCGA-GBM,80.769,train
+BraTS-GLI-00140-000,00140,000,8,TCGA-GBM,16.748,train
+BraTS-GLI-00142-000,00142,000,6,TCGA-GBM,88.649,val
+BraTS-GLI-00143-000,00143,000,6,TCGA-GBM,162.623,train
+BraTS-GLI-00144-000,00144,000,6,TCGA-GBM,64.347,train
+BraTS-GLI-00146-000,00146,000,6,TCGA-GBM,184.72,train
+BraTS-GLI-00147-000,00147,000,6,TCGA-GBM,175.302,train
+BraTS-GLI-00148-000,00148,000,11,TCGA-GBM,58.817,train
+BraTS-GLI-00149-000,00149,000,5,TCGA-GBM,24.434,train
+BraTS-GLI-00150-000,00150,000,9,TCGA-GBM,162.397,test_internal
+BraTS-GLI-00151-000,00151,000,5,TCGA-GBM,186.689,test_internal
+BraTS-GLI-00152-000,00152,000,1,Private Collection,43.797,val
+BraTS-GLI-00154-000,00154,000,1,Private Collection,101.416,train
+BraTS-GLI-00155-000,00155,000,1,Private Collection,23.396,test_internal
+BraTS-GLI-00156-000,00156,000,1,Private Collection,140.635,train
+BraTS-GLI-00157-000,00157,000,1,Private Collection,40.916,test_internal
+BraTS-GLI-00158-000,00158,000,1,Private Collection,149.997,train
+BraTS-GLI-00159-000,00159,000,1,Private Collection,103.304,train
+BraTS-GLI-00160-000,00160,000,1,Private Collection,125.68,train
+BraTS-GLI-00162-000,00162,000,1,Private Collection,31.569,train
+BraTS-GLI-00165-000,00165,000,1,Private Collection,74.472,train
+BraTS-GLI-00166-000,00166,000,1,Private Collection,98.161,train
+BraTS-GLI-00167-000,00167,000,1,Private Collection,61.507,val
+BraTS-GLI-00170-000,00170,000,1,Private Collection,23.792,train
+BraTS-GLI-00171-000,00171,000,1,Private Collection,62.941,train
+BraTS-GLI-00172-000,00172,000,1,Private Collection,137.737,val
+BraTS-GLI-00176-000,00176,000,1,Private Collection,129.272,train
+BraTS-GLI-00177-000,00177,000,1,Private Collection,150.08,train
+BraTS-GLI-00178-000,00178,000,1,Private Collection,127.388,val
+BraTS-GLI-00183-000,00183,000,1,Private Collection,154.011,test_internal
+BraTS-GLI-00184-000,00184,000,1,Private Collection,78.134,val
+BraTS-GLI-00185-000,00185,000,1,Private Collection,62.512,test_internal
+BraTS-GLI-00186-000,00186,000,1,Private Collection,117.131,train
+BraTS-GLI-00187-000,00187,000,1,Private Collection,171.038,train
+BraTS-GLI-00188-000,00188,000,1,Private Collection,53.458,train
+BraTS-GLI-00191-000,00191,000,1,Private Collection,135.328,train
+BraTS-GLI-00192-000,00192,000,1,Private Collection,35.722,train
+BraTS-GLI-00193-000,00193,000,1,Private Collection,71.098,train
+BraTS-GLI-00194-000,00194,000,1,Private Collection,47.503,train
+BraTS-GLI-00195-000,00195,000,1,Private Collection,70.393,train
+BraTS-GLI-00196-000,00196,000,1,Private Collection,92.279,val
+BraTS-GLI-00199-000,00199,000,1,Private Collection,75.415,test_internal
+BraTS-GLI-00201-000,00201,000,1,Private Collection,147.786,train
+BraTS-GLI-00203-000,00203,000,1,Private Collection,105.469,train
+BraTS-GLI-00204-000,00204,000,1,Private Collection,29.85,train
+BraTS-GLI-00206-000,00206,000,1,Private Collection,34.711,train
+BraTS-GLI-00207-000,00207,000,1,Private Collection,136.827,train
+BraTS-GLI-00209-000,00209,000,1,Private Collection,43.342,train
+BraTS-GLI-00210-000,00210,000,1,Private Collection,31.229,train
+BraTS-GLI-00211-000,00211,000,1,Private Collection,132.888,train
+BraTS-GLI-00212-000,00212,000,1,Private Collection,74.191,val
+BraTS-GLI-00214-000,00214,000,1,Private Collection,70.265,train
+BraTS-GLI-00216-000,00216,000,1,Private Collection,163.678,train
+BraTS-GLI-00217-000,00217,000,1,Private Collection,160.793,train
+BraTS-GLI-00218-000,00218,000,1,Private Collection,11.796,train
+BraTS-GLI-00219-000,00219,000,1,Private Collection,9.173,train
+BraTS-GLI-00220-000,00220,000,1,Private Collection,38.0,val
+BraTS-GLI-00221-000,00221,000,1,Private Collection,27.719,train
+BraTS-GLI-00222-000,00222,000,1,Private Collection,17.539,train
+BraTS-GLI-00227-000,00227,000,1,Private Collection,29.239,train
+BraTS-GLI-00228-000,00228,000,1,Private Collection,51.32,train
+BraTS-GLI-00230-000,00230,000,1,Private Collection,75.949,train
+BraTS-GLI-00231-000,00231,000,1,Private Collection,79.221,train
+BraTS-GLI-00233-000,00233,000,1,Private Collection,86.812,test_internal
+BraTS-GLI-00234-000,00234,000,1,Private Collection,104.074,train
+BraTS-GLI-00235-000,00235,000,1,Private Collection,104.995,test_internal
+BraTS-GLI-00236-000,00236,000,1,Private Collection,45.076,val
+BraTS-GLI-00237-000,00237,000,1,Private Collection,52.639,train
+BraTS-GLI-00238-000,00238,000,1,Private Collection,58.354,train
+BraTS-GLI-00239-000,00239,000,1,Private Collection,68.663,train
+BraTS-GLI-00240-000,00240,000,1,Private Collection,144.026,train
+BraTS-GLI-00241-000,00241,000,1,Private Collection,43.568,train
+BraTS-GLI-00242-000,00242,000,1,Private Collection,166.996,test_internal
+BraTS-GLI-00243-000,00243,000,1,Private Collection,85.827,train
+BraTS-GLI-00246-000,00246,000,1,Private Collection,22.112,train
+BraTS-GLI-00247-000,00247,000,1,Private Collection,139.2,test_internal
+BraTS-GLI-00249-000,00249,000,1,Private Collection,131.601,train
+BraTS-GLI-00250-000,00250,000,1,Private Collection,104.014,test_internal
+BraTS-GLI-00251-000,00251,000,1,Private Collection,10.008,train
+BraTS-GLI-00253-000,00253,000,1,Private Collection,55.909,test_internal
+BraTS-GLI-00254-000,00254,000,1,Private Collection,98.69,val
+BraTS-GLI-00258-000,00258,000,1,Private Collection,20.404,train
+BraTS-GLI-00259-000,00259,000,1,Private Collection,99.594,val
+BraTS-GLI-00260-000,00260,000,1,Private Collection,84.67,train
+BraTS-GLI-00261-000,00261,000,1,Private Collection,134.165,train
+BraTS-GLI-00262-000,00262,000,1,Private Collection,15.581,train
+BraTS-GLI-00263-000,00263,000,1,Private Collection,87.449,train
+BraTS-GLI-00266-000,00266,000,1,Private Collection,175.363,train
+BraTS-GLI-00267-000,00267,000,1,Private Collection,102.407,train
+BraTS-GLI-00269-000,00269,000,1,Private Collection,96.63,test_internal
+BraTS-GLI-00270-000,00270,000,1,Private Collection,48.698,train
+BraTS-GLI-00271-000,00271,000,1,Private Collection,151.279,train
+BraTS-GLI-00273-000,00273,000,1,Private Collection,116.115,train
+BraTS-GLI-00274-000,00274,000,1,Private Collection,45.951,train
+BraTS-GLI-00275-000,00275,000,1,Private Collection,69.029,train
+BraTS-GLI-00280-000,00280,000,1,Private Collection,30.654,train
+BraTS-GLI-00281-000,00281,000,1,Private Collection,121.148,train
+BraTS-GLI-00282-000,00282,000,1,Private Collection,52.485,train
+BraTS-GLI-00283-000,00283,000,1,Private Collection,73.803,train
+BraTS-GLI-00284-000,00284,000,1,Private Collection,19.15,val
+BraTS-GLI-00285-000,00285,000,1,Private Collection,6.487,train
+BraTS-GLI-00286-000,00286,000,1,Private Collection,77.815,train
+BraTS-GLI-00288-000,00288,000,1,Private Collection,18.374,train
+BraTS-GLI-00289-000,00289,000,1,Private Collection,40.355,train
+BraTS-GLI-00290-000,00290,000,1,Private Collection,118.394,test_internal
+BraTS-GLI-00291-000,00291,000,1,Private Collection,57.452,test_internal
+BraTS-GLI-00292-000,00292,000,1,Private Collection,37.429,train
+BraTS-GLI-00293-000,00293,000,1,Private Collection,34.459,test_internal
+BraTS-GLI-00294-000,00294,000,1,Private Collection,148.942,train
+BraTS-GLI-00296-000,00296,000,1,Private Collection,33.412,train
+BraTS-GLI-00297-000,00297,000,1,Private Collection,92.405,train
+BraTS-GLI-00298-000,00298,000,1,Private Collection,27.849,train
+BraTS-GLI-00299-000,00299,000,1,Private Collection,59.335,train
+BraTS-GLI-00300-000,00300,000,1,Private Collection,169.685,train
+BraTS-GLI-00301-000,00301,000,1,Private Collection,75.163,val
+BraTS-GLI-00303-000,00303,000,1,Private Collection,113.04,train
+BraTS-GLI-00304-000,00304,000,1,Private Collection,155.834,train
+BraTS-GLI-00305-000,00305,000,1,Private Collection,57.981,val
+BraTS-GLI-00306-000,00306,000,1,Private Collection,62.84,train
+BraTS-GLI-00309-000,00309,000,1,Private Collection,42.154,val
+BraTS-GLI-00310-000,00310,000,1,Private Collection,97.205,train
+BraTS-GLI-00311-000,00311,000,1,Private Collection,19.464,test_internal
+BraTS-GLI-00312-000,00312,000,1,Private Collection,122.547,train
+BraTS-GLI-00313-000,00313,000,1,Private Collection,36.221,train
+BraTS-GLI-00314-000,00314,000,1,Private Collection,22.211,train
+BraTS-GLI-00316-000,00316,000,1,Private Collection,35.375,train
+BraTS-GLI-00317-000,00317,000,1,Private Collection,57.894,val
+BraTS-GLI-00318-000,00318,000,1,Private Collection,171.454,train
+BraTS-GLI-00320-000,00320,000,1,Private Collection,39.411,test_internal
+BraTS-GLI-00321-000,00321,000,1,Private Collection,20.752,test_internal
+BraTS-GLI-00322-000,00322,000,1,Private Collection,148.914,train
+BraTS-GLI-00324-000,00324,000,1,Private Collection,83.418,train
+BraTS-GLI-00325-000,00325,000,1,Private Collection,139.507,train
+BraTS-GLI-00327-000,00327,000,1,Private Collection,98.456,train
+BraTS-GLI-00328-000,00328,000,1,Private Collection,57.075,train
+BraTS-GLI-00329-000,00329,000,1,Private Collection,24.992,val
+BraTS-GLI-00331-000,00331,000,1,Private Collection,26.806,test_internal
+BraTS-GLI-00332-000,00332,000,1,Private Collection,37.115,train
+BraTS-GLI-00334-000,00334,000,1,Private Collection,48.049,train
+BraTS-GLI-00336-000,00336,000,1,Private Collection,145.124,train
+BraTS-GLI-00338-000,00338,000,1,Private Collection,113.856,test_internal
+BraTS-GLI-00339-000,00339,000,1,Private Collection,84.444,train
+BraTS-GLI-00340-000,00340,000,1,Private Collection,33.006,train
+BraTS-GLI-00341-000,00341,000,1,Private Collection,24.867,val
+BraTS-GLI-00343-000,00343,000,1,Private Collection,30.642,train
+BraTS-GLI-00344-000,00344,000,1,Private Collection,36.937,train
+BraTS-GLI-00346-000,00346,000,1,Private Collection,39.61,val
+BraTS-GLI-00347-000,00347,000,1,Private Collection,87.535,train
+BraTS-GLI-00348-000,00348,000,1,Private Collection,21.929,train
+BraTS-GLI-00349-000,00349,000,1,Private Collection,90.889,train
+BraTS-GLI-00350-000,00350,000,1,Private Collection,60.06,train
+BraTS-GLI-00351-000,00351,000,1,Private Collection,103.101,train
+BraTS-GLI-00352-000,00352,000,1,Private Collection,44.17,train
+BraTS-GLI-00353-000,00353,000,1,Private Collection,79.512,train
+BraTS-GLI-00356-000,00356,000,1,Private Collection,34.797,train
+BraTS-GLI-00359-000,00359,000,1,Private Collection,77.401,val
+BraTS-GLI-00360-000,00360,000,1,Private Collection,78.394,train
+BraTS-GLI-00364-000,00364,000,1,Private Collection,74.666,train
+BraTS-GLI-00366-000,00366,000,1,Private Collection,102.847,val
+BraTS-GLI-00367-000,00367,000,1,Private Collection,87.782,val
+BraTS-GLI-00369-000,00369,000,1,Private Collection,197.633,train
+BraTS-GLI-00370-000,00370,000,1,Private Collection,78.083,train
+BraTS-GLI-00371-000,00371,000,1,Private Collection,83.82,train
+BraTS-GLI-00373-000,00373,000,1,Private Collection,17.892,train
+BraTS-GLI-00375-000,00375,000,1,Private Collection,149.897,train
+BraTS-GLI-00376-000,00376,000,1,Private Collection,34.854,train
+BraTS-GLI-00377-000,00377,000,1,Private Collection,30.602,train
+BraTS-GLI-00378-000,00378,000,1,Private Collection,38.093,train
+BraTS-GLI-00379-000,00379,000,1,Private Collection,22.733,train
+BraTS-GLI-00380-000,00380,000,1,Private Collection,9.427,train
+BraTS-GLI-00382-000,00382,000,1,Private Collection,53.436,test_internal
+BraTS-GLI-00383-000,00383,000,1,Private Collection,89.335,test_internal
+BraTS-GLI-00386-000,00386,000,1,Private Collection,72.844,train
+BraTS-GLI-00387-000,00387,000,1,Private Collection,19.476,train
+BraTS-GLI-00388-000,00388,000,1,Private Collection,183.696,train
+BraTS-GLI-00389-000,00389,000,1,Private Collection,16.585,train
+BraTS-GLI-00390-000,00390,000,1,Private Collection,17.056,train
+BraTS-GLI-00391-000,00391,000,1,Private Collection,82.78,train
+BraTS-GLI-00392-000,00392,000,1,Private Collection,47.59,train
+BraTS-GLI-00395-000,00395,000,1,Private Collection,102.344,train
+BraTS-GLI-00397-000,00397,000,1,Private Collection,159.59,test_internal
+BraTS-GLI-00399-000,00399,000,1,Private Collection,65.222,val
+BraTS-GLI-00400-000,00400,000,1,Private Collection,209.795,val
+BraTS-GLI-00401-000,00401,000,1,Private Collection,137.477,test_internal
+BraTS-GLI-00402-000,00402,000,1,Private Collection,231.389,test_internal
+BraTS-GLI-00403-000,00403,000,1,Private Collection,35.546,train
+BraTS-GLI-00404-000,00404,000,1,Private Collection,148.743,test_internal
+BraTS-GLI-00405-000,00405,000,1,Private Collection,143.322,train
+BraTS-GLI-00406-000,00406,000,1,Private Collection,69.772,train
+BraTS-GLI-00407-000,00407,000,1,Private Collection,121.57,test_internal
+BraTS-GLI-00409-000,00409,000,1,Private Collection,120.207,train
+BraTS-GLI-00410-000,00410,000,1,Private Collection,51.838,test_internal
+BraTS-GLI-00412-000,00412,000,1,Private Collection,50.946,test_internal
+BraTS-GLI-00413-000,00413,000,1,Private Collection,90.459,val
+BraTS-GLI-00414-000,00414,000,1,Private Collection,106.502,train
+BraTS-GLI-00416-000,00416,000,1,Private Collection,206.933,train
+BraTS-GLI-00417-000,00417,000,1,Private Collection,189.011,train
+BraTS-GLI-00418-000,00418,000,1,Private Collection,174.308,train
+BraTS-GLI-00419-000,00419,000,1,Private Collection,32.19,val
+BraTS-GLI-00421-000,00421,000,1,Private Collection,126.305,train
+BraTS-GLI-00423-000,00423,000,1,Private Collection,58.458,val
+BraTS-GLI-00425-000,00425,000,1,Private Collection,25.776,train
+BraTS-GLI-00426-000,00426,000,1,Private Collection,147.051,test_internal
+BraTS-GLI-00429-000,00429,000,1,Private Collection,139.567,test_internal
+BraTS-GLI-00430-000,00430,000,1,Private Collection,66.852,train
+BraTS-GLI-00431-000,00431,000,1,Private Collection,17.486,train
+BraTS-GLI-00432-000,00432,000,1,Private Collection,176.116,train
+BraTS-GLI-00433-000,00433,000,1,Private Collection,33.635,train
+BraTS-GLI-00436-000,00436,000,1,Private Collection,113.358,train
+BraTS-GLI-00440-000,00440,000,1,Private Collection,94.051,test_internal
+BraTS-GLI-00441-000,00441,000,1,Private Collection,44.235,train
+BraTS-GLI-00442-000,00442,000,20,CPTAC-GBM,44.986,train
+BraTS-GLI-00443-000,00443,000,20,CPTAC-GBM,104.055,val
+BraTS-GLI-00444-000,00444,000,20,CPTAC-GBM,20.466,train
+BraTS-GLI-00445-000,00445,000,20,CPTAC-GBM,153.071,train
+BraTS-GLI-00446-000,00446,000,20,CPTAC-GBM,216.245,train
+BraTS-GLI-00448-000,00448,000,20,CPTAC-GBM,89.503,train
+BraTS-GLI-00449-000,00449,000,20,CPTAC-GBM,220.576,val
+BraTS-GLI-00451-000,00451,000,20,CPTAC-GBM,146.44,train
+BraTS-GLI-00452-000,00452,000,20,CPTAC-GBM,157.089,train
+BraTS-GLI-00453-000,00453,000,20,CPTAC-GBM,71.632,test_internal
+BraTS-GLI-00454-000,00454,000,20,CPTAC-GBM,157.414,train
+BraTS-GLI-00455-000,00455,000,20,CPTAC-GBM,113.63,train
+BraTS-GLI-00456-000,00456,000,20,CPTAC-GBM,192.199,test_internal
+BraTS-GLI-00457-000,00457,000,20,CPTAC-GBM,83.563,test_internal
+BraTS-GLI-00459-000,00459,000,20,CPTAC-GBM,79.454,train
+BraTS-GLI-00464-000,00464,000,18,Private Collection,12.993,test_external
+BraTS-GLI-00464-001,00464,001,18,Private Collection,10.719,test_external
+BraTS-GLI-00466-000,00466,000,18,Private Collection,138.631,test_external
+BraTS-GLI-00468-000,00468,000,18,Private Collection,174.309,test_external
+BraTS-GLI-00469-000,00469,000,18,Private Collection,81.746,test_external
+BraTS-GLI-00469-001,00469,001,18,Private Collection,76.718,test_external
+BraTS-GLI-00470-000,00470,000,18,Private Collection,104.795,test_external
+BraTS-GLI-00472-000,00472,000,18,Private Collection,80.45,test_external
+BraTS-GLI-00477-000,00477,000,18,Private Collection,193.116,test_external
+BraTS-GLI-00477-001,00477,001,18,Private Collection,193.014,test_external
+BraTS-GLI-00478-000,00478,000,18,Private Collection,81.208,test_external
+BraTS-GLI-00478-001,00478,001,18,Private Collection,126.241,test_external
+BraTS-GLI-00479-000,00479,000,18,Private Collection,45.021,test_external
+BraTS-GLI-00479-001,00479,001,18,Private Collection,77.802,test_external
+BraTS-GLI-00480-000,00480,000,18,Private Collection,84.681,test_external
+BraTS-GLI-00480-001,00480,001,18,Private Collection,107.398,test_external
+BraTS-GLI-00481-000,00481,000,18,Private Collection,148.597,test_external
+BraTS-GLI-00481-001,00481,001,18,Private Collection,165.6,test_external
+BraTS-GLI-00483-000,00483,000,18,Private Collection,174.946,test_external
+BraTS-GLI-00483-001,00483,001,18,Private Collection,182.662,test_external
+BraTS-GLI-00485-000,00485,000,18,Private Collection,29.563,test_external
+BraTS-GLI-00485-001,00485,001,18,Private Collection,39.457,test_external
+BraTS-GLI-00488-000,00488,000,18,Private Collection,55.818,test_external
+BraTS-GLI-00491-000,00491,000,18,Private Collection,99.834,test_external
+BraTS-GLI-00491-001,00491,001,18,Private Collection,97.063,test_external
+BraTS-GLI-00493-000,00493,000,18,Private Collection,34.451,test_external
+BraTS-GLI-00494-000,00494,000,18,Private Collection,174.35,test_external
+BraTS-GLI-00494-001,00494,001,18,Private Collection,118.353,test_external
+BraTS-GLI-00495-000,00495,000,18,Private Collection,99.302,test_external
+BraTS-GLI-00495-001,00495,001,18,Private Collection,97.215,test_external
+BraTS-GLI-00496-000,00496,000,18,Private Collection,45.528,test_external
+BraTS-GLI-00498-000,00498,000,18,Private Collection,120.263,test_external
+BraTS-GLI-00498-001,00498,001,18,Private Collection,102.466,test_external
+BraTS-GLI-00499-000,00499,000,18,Private Collection,105.926,test_external
+BraTS-GLI-00499-001,00499,001,18,Private Collection,144.798,test_external
+BraTS-GLI-00500-000,00500,000,18,Private Collection,55.083,test_external
+BraTS-GLI-00500-001,00500,001,18,Private Collection,61.602,test_external
+BraTS-GLI-00501-000,00501,000,18,Private Collection,194.15,test_external
+BraTS-GLI-00502-000,00502,000,18,Private Collection,95.547,test_external
+BraTS-GLI-00502-001,00502,001,18,Private Collection,76.681,test_external
+BraTS-GLI-00504-000,00504,000,18,Private Collection,107.86,test_external
+BraTS-GLI-00505-000,00505,000,18,Private Collection,86.824,test_external
+BraTS-GLI-00506-000,00506,000,18,Private Collection,88.284,test_external
+BraTS-GLI-00507-000,00507,000,18,Private Collection,161.571,test_external
+BraTS-GLI-00510-000,00510,000,18,Private Collection,100.941,test_external
+BraTS-GLI-00510-001,00510,001,18,Private Collection,45.293,test_external
+BraTS-GLI-00511-000,00511,000,18,Private Collection,90.377,test_external
+BraTS-GLI-00511-001,00511,001,18,Private Collection,144.999,test_external
+BraTS-GLI-00512-000,00512,000,18,Private Collection,163.802,test_external
+BraTS-GLI-00513-000,00513,000,18,Private Collection,182.435,test_external
+BraTS-GLI-00514-000,00514,000,18,Private Collection,40.35,test_external
+BraTS-GLI-00514-001,00514,001,18,Private Collection,120.053,test_external
+BraTS-GLI-00516-000,00516,000,18,Private Collection,172.508,test_external
+BraTS-GLI-00517-000,00517,000,18,Private Collection,142.604,test_external
+BraTS-GLI-00517-001,00517,001,18,Private Collection,161.682,test_external
+BraTS-GLI-00518-000,00518,000,18,Private Collection,56.315,test_external
+BraTS-GLI-00518-001,00518,001,18,Private Collection,71.796,test_external
+BraTS-GLI-00519-000,00519,000,18,Private Collection,63.558,test_external
+BraTS-GLI-00520-000,00520,000,18,Private Collection,41.03,test_external
+BraTS-GLI-00520-001,00520,001,18,Private Collection,51.036,test_external
+BraTS-GLI-00523-000,00523,000,18,Private Collection,55.808,test_external
+BraTS-GLI-00524-000,00524,000,18,Private Collection,79.757,test_external
+BraTS-GLI-00525-000,00525,000,18,Private Collection,95.198,test_external
+BraTS-GLI-00525-001,00525,001,18,Private Collection,103.083,test_external
+BraTS-GLI-00526-000,00526,000,18,Private Collection,162.816,test_external
+BraTS-GLI-00528-000,00528,000,18,Private Collection,226.72,test_external
+BraTS-GLI-00529-000,00529,000,18,Private Collection,55.142,test_external
+BraTS-GLI-00530-000,00530,000,18,Private Collection,8.224,test_external
+BraTS-GLI-00532-000,00532,000,18,Private Collection,169.057,test_external
+BraTS-GLI-00533-000,00533,000,18,Private Collection,76.259,test_external
+BraTS-GLI-00537-000,00537,000,18,Private Collection,93.399,test_external
+BraTS-GLI-00538-000,00538,000,18,Private Collection,211.565,test_external
+BraTS-GLI-00539-000,00539,000,18,Private Collection,131.085,test_external
+BraTS-GLI-00540-000,00540,000,18,Private Collection,12.486,test_external
+BraTS-GLI-00540-001,00540,001,18,Private Collection,8.067,test_external
+BraTS-GLI-00542-000,00542,000,18,Private Collection,86.504,test_external
+BraTS-GLI-00543-000,00543,000,18,Private Collection,120.39,test_external
+BraTS-GLI-00544-000,00544,000,18,Private Collection,28.25,test_external
+BraTS-GLI-00544-001,00544,001,18,Private Collection,52.3,test_external
+BraTS-GLI-00545-000,00545,000,18,Private Collection,73.286,test_external
+BraTS-GLI-00545-001,00545,001,18,Private Collection,79.736,test_external
+BraTS-GLI-00547-000,00547,000,18,Private Collection,33.76,test_external
+BraTS-GLI-00547-001,00547,001,18,Private Collection,63.086,test_external
+BraTS-GLI-00548-000,00548,000,18,Private Collection,224.828,test_external
+BraTS-GLI-00548-001,00548,001,18,Private Collection,206.475,test_external
+BraTS-GLI-00549-000,00549,000,18,Private Collection,107.095,test_external
+BraTS-GLI-00549-001,00549,001,18,Private Collection,163.568,test_external
+BraTS-GLI-00550-000,00550,000,18,Private Collection,30.84,test_external
+BraTS-GLI-00550-001,00550,001,18,Private Collection,40.469,test_external
+BraTS-GLI-00551-000,00551,000,18,Private Collection,110.13,test_external
+BraTS-GLI-00552-000,00552,000,18,Private Collection,146.01,test_external
+BraTS-GLI-00552-001,00552,001,18,Private Collection,96.851,test_external
+BraTS-GLI-00554-000,00554,000,18,Private Collection,142.355,test_external
+BraTS-GLI-00555-000,00555,000,18,Private Collection,44.554,test_external
+BraTS-GLI-00555-001,00555,001,18,Private Collection,31.609,test_external
+BraTS-GLI-00556-000,00556,000,18,Private Collection,118.042,test_external
+BraTS-GLI-00556-001,00556,001,18,Private Collection,91.019,test_external
+BraTS-GLI-00557-000,00557,000,18,Private Collection,45.507,test_external
+BraTS-GLI-00558-000,00558,000,18,Private Collection,189.258,test_external
+BraTS-GLI-00558-001,00558,001,18,Private Collection,246.036,test_external
+BraTS-GLI-00559-000,00559,000,18,Private Collection,158.833,test_external
+BraTS-GLI-00559-001,00559,001,18,Private Collection,205.436,test_external
+BraTS-GLI-00561-000,00561,000,4,Private Collection,142.81,train
+BraTS-GLI-00563-000,00563,000,4,Private Collection,116.53,train
+BraTS-GLI-00565-000,00565,000,4,Private Collection,83.29,train
+BraTS-GLI-00567-000,00567,000,16,IvyGAP,42.636,test_internal
+BraTS-GLI-00568-000,00568,000,16,IvyGAP,224.832,test_internal
+BraTS-GLI-00569-000,00569,000,16,IvyGAP,147.861,train
+BraTS-GLI-00570-000,00570,000,16,IvyGAP,59.342,train
+BraTS-GLI-00571-000,00571,000,16,IvyGAP,46.23,val
+BraTS-GLI-00572-000,00572,000,16,IvyGAP,83.463,train
+BraTS-GLI-00574-000,00574,000,16,IvyGAP,98.996,test_internal
+BraTS-GLI-00575-000,00575,000,16,IvyGAP,120.374,train
+BraTS-GLI-00576-000,00576,000,16,IvyGAP,79.08,train
+BraTS-GLI-00577-000,00577,000,16,IvyGAP,111.967,train
+BraTS-GLI-00578-000,00578,000,16,IvyGAP,173.764,val
+BraTS-GLI-00579-000,00579,000,16,IvyGAP,107.675,train
+BraTS-GLI-00580-000,00580,000,16,IvyGAP,157.326,train
+BraTS-GLI-00581-000,00581,000,16,IvyGAP,138.46,train
+BraTS-GLI-00582-000,00582,000,16,IvyGAP,51.782,train
+BraTS-GLI-00583-000,00583,000,16,IvyGAP,158.379,train
+BraTS-GLI-00584-000,00584,000,16,IvyGAP,12.47,train
+BraTS-GLI-00586-000,00586,000,16,IvyGAP,105.016,val
+BraTS-GLI-00587-000,00587,000,16,IvyGAP,150.203,train
+BraTS-GLI-00588-000,00588,000,16,IvyGAP,95.788,train
+BraTS-GLI-00589-000,00589,000,16,IvyGAP,98.512,test_internal
+BraTS-GLI-00590-000,00590,000,16,IvyGAP,107.935,train
+BraTS-GLI-00591-000,00591,000,16,IvyGAP,147.383,train
+BraTS-GLI-00593-000,00593,000,16,IvyGAP,85.112,train
+BraTS-GLI-00594-000,00594,000,16,IvyGAP,77.74,train
+BraTS-GLI-00596-000,00596,000,16,IvyGAP,78.584,train
+BraTS-GLI-00597-000,00597,000,16,IvyGAP,78.549,train
+BraTS-GLI-00598-000,00598,000,16,IvyGAP,98.011,train
+BraTS-GLI-00599-000,00599,000,16,IvyGAP,111.614,train
+BraTS-GLI-00601-000,00601,000,18,Private Collection,85.98,test_external
+BraTS-GLI-00602-000,00602,000,18,Private Collection,36.091,test_external
+BraTS-GLI-00602-001,00602,001,18,Private Collection,32.098,test_external
+BraTS-GLI-00604-000,00604,000,18,Private Collection,149.786,test_external
+BraTS-GLI-00605-000,00605,000,18,Private Collection,252.294,test_external
+BraTS-GLI-00606-000,00606,000,18,Private Collection,177.191,test_external
+BraTS-GLI-00607-000,00607,000,18,Private Collection,91.128,test_external
+BraTS-GLI-00607-001,00607,001,18,Private Collection,97.705,test_external
+BraTS-GLI-00608-000,00608,000,18,Private Collection,107.636,test_external
+BraTS-GLI-00608-001,00608,001,18,Private Collection,115.676,test_external
+BraTS-GLI-00610-000,00610,000,18,Private Collection,70.246,test_external
+BraTS-GLI-00610-001,00610,001,18,Private Collection,73.176,test_external
+BraTS-GLI-00611-000,00611,000,18,Private Collection,89.468,test_external
+BraTS-GLI-00611-001,00611,001,18,Private Collection,88.316,test_external
+BraTS-GLI-00612-000,00612,000,18,Private Collection,149.953,test_external
+BraTS-GLI-00612-001,00612,001,18,Private Collection,54.45,test_external
+BraTS-GLI-00613-000,00613,000,18,Private Collection,77.497,test_external
+BraTS-GLI-00613-001,00613,001,18,Private Collection,59.924,test_external
+BraTS-GLI-00615-000,00615,000,18,Private Collection,26.577,test_external
+BraTS-GLI-00616-000,00616,000,18,Private Collection,132.715,test_external
+BraTS-GLI-00618-000,00618,000,18,Private Collection,101.365,test_external
+BraTS-GLI-00619-000,00619,000,18,Private Collection,128.899,test_external
+BraTS-GLI-00619-001,00619,001,18,Private Collection,24.056,test_external
+BraTS-GLI-00620-000,00620,000,18,Private Collection,104.718,test_external
+BraTS-GLI-00620-001,00620,001,18,Private Collection,144.593,test_external
+BraTS-GLI-00621-000,00621,000,18,Private Collection,26.835,test_external
+BraTS-GLI-00622-000,00622,000,18,Private Collection,35.134,test_external
+BraTS-GLI-00623-000,00623,000,18,Private Collection,165.827,test_external
+BraTS-GLI-00624-000,00624,000,18,Private Collection,75.87,test_external
+BraTS-GLI-00625-000,00625,000,18,Private Collection,153.686,test_external
+BraTS-GLI-00626-000,00626,000,18,Private Collection,20.19,test_external
+BraTS-GLI-00628-000,00628,000,18,Private Collection,55.153,test_external
+BraTS-GLI-00630-000,00630,000,18,Private Collection,61.558,test_external
+BraTS-GLI-00630-001,00630,001,18,Private Collection,115.439,test_external
+BraTS-GLI-00631-000,00631,000,18,Private Collection,127.51,test_external
+BraTS-GLI-00636-000,00636,000,18,Private Collection,31.924,test_external
+BraTS-GLI-00636-001,00636,001,18,Private Collection,18.151,test_external
+BraTS-GLI-00638-000,00638,000,18,Private Collection,142.363,test_external
+BraTS-GLI-00639-000,00639,000,18,Private Collection,44.969,test_external
+BraTS-GLI-00640-000,00640,000,18,Private Collection,106.459,test_external
+BraTS-GLI-00641-000,00641,000,18,Private Collection,33.041,test_external
+BraTS-GLI-00641-001,00641,001,18,Private Collection,35.53,test_external
+BraTS-GLI-00642-000,00642,000,18,Private Collection,19.538,test_external
+BraTS-GLI-00645-000,00645,000,18,Private Collection,17.702,test_external
+BraTS-GLI-00645-001,00645,001,18,Private Collection,20.044,test_external
+BraTS-GLI-00646-000,00646,000,18,Private Collection,125.195,test_external
+BraTS-GLI-00646-001,00646,001,18,Private Collection,164.161,test_external
+BraTS-GLI-00649-000,00649,000,18,Private Collection,156.968,test_external
+BraTS-GLI-00649-001,00649,001,18,Private Collection,114.495,test_external
+BraTS-GLI-00650-000,00650,000,18,Private Collection,85.611,test_external
+BraTS-GLI-00651-000,00651,000,18,Private Collection,20.108,test_external
+BraTS-GLI-00652-000,00652,000,18,Private Collection,181.575,test_external
+BraTS-GLI-00654-000,00654,000,18,Private Collection,97.433,test_external
+BraTS-GLI-00654-001,00654,001,18,Private Collection,102.252,test_external
+BraTS-GLI-00655-000,00655,000,18,Private Collection,145.081,test_external
+BraTS-GLI-00655-001,00655,001,18,Private Collection,148.517,test_external
+BraTS-GLI-00656-000,00656,000,18,Private Collection,125.543,test_external
+BraTS-GLI-00657-000,00657,000,18,Private Collection,245.49,test_external
+BraTS-GLI-00658-000,00658,000,18,Private Collection,71.561,test_external
+BraTS-GLI-00659-000,00659,000,18,Private Collection,30.093,test_external
+BraTS-GLI-00661-000,00661,000,18,Private Collection,117.203,test_external
+BraTS-GLI-00663-000,00663,000,18,Private Collection,183.583,test_external
+BraTS-GLI-00667-000,00667,000,18,Private Collection,86.605,test_external
+BraTS-GLI-00668-000,00668,000,18,Private Collection,189.207,test_external
+BraTS-GLI-00674-000,00674,000,18,Private Collection,111.652,test_external
+BraTS-GLI-00674-001,00674,001,18,Private Collection,121.123,test_external
+BraTS-GLI-00675-000,00675,000,18,Private Collection,20.026,test_external
+BraTS-GLI-00675-001,00675,001,18,Private Collection,7.089,test_external
+BraTS-GLI-00676-000,00676,000,18,Private Collection,76.003,test_external
+BraTS-GLI-00676-001,00676,001,18,Private Collection,61.557,test_external
+BraTS-GLI-00677-000,00677,000,18,Private Collection,181.191,test_external
+BraTS-GLI-00679-000,00679,000,18,Private Collection,173.503,test_external
+BraTS-GLI-00680-000,00680,000,18,Private Collection,72.702,test_external
+BraTS-GLI-00680-001,00680,001,18,Private Collection,62.146,test_external
+BraTS-GLI-00682-000,00682,000,18,Private Collection,81.79,test_external
+BraTS-GLI-00682-001,00682,001,18,Private Collection,114.032,test_external
+BraTS-GLI-00683-000,00683,000,18,Private Collection,119.693,test_external
+BraTS-GLI-00683-001,00683,001,18,Private Collection,193.54,test_external
+BraTS-GLI-00684-000,00684,000,18,Private Collection,23.329,test_external
+BraTS-GLI-00685-000,00685,000,18,Private Collection,89.333,test_external
+BraTS-GLI-00685-001,00685,001,18,Private Collection,114.056,test_external
+BraTS-GLI-00686-000,00686,000,18,Private Collection,255.108,test_external
+BraTS-GLI-00687-000,00687,000,18,Private Collection,92.543,test_external
+BraTS-GLI-00688-000,00688,000,18,Private Collection,24.277,test_external
+BraTS-GLI-00689-000,00689,000,18,Private Collection,141.967,test_external
+BraTS-GLI-00689-001,00689,001,18,Private Collection,185.011,test_external
+BraTS-GLI-00690-000,00690,000,18,Private Collection,50.717,test_external
+BraTS-GLI-00691-000,00691,000,18,Private Collection,65.669,test_external
+BraTS-GLI-00691-001,00691,001,18,Private Collection,52.008,test_external
+BraTS-GLI-00692-000,00692,000,18,Private Collection,67.827,test_external
+BraTS-GLI-00692-001,00692,001,18,Private Collection,69.689,test_external
+BraTS-GLI-00693-000,00693,000,18,Private Collection,131.654,test_external
+BraTS-GLI-00694-000,00694,000,18,Private Collection,70.468,test_external
+BraTS-GLI-00694-001,00694,001,18,Private Collection,107.949,test_external
+BraTS-GLI-00697-000,00697,000,18,Private Collection,139.74,test_external
+BraTS-GLI-00698-000,00698,000,18,Private Collection,129.121,test_external
+BraTS-GLI-00703-000,00703,000,18,Private Collection,98.144,test_external
+BraTS-GLI-00703-001,00703,001,18,Private Collection,229.819,test_external
+BraTS-GLI-00704-000,00704,000,18,Private Collection,66.146,test_external
+BraTS-GLI-00705-000,00705,000,18,Private Collection,17.329,test_external
+BraTS-GLI-00706-000,00706,000,18,Private Collection,148.348,test_external
+BraTS-GLI-00707-000,00707,000,18,Private Collection,103.906,test_external
+BraTS-GLI-00708-000,00708,000,18,Private Collection,16.53,test_external
+BraTS-GLI-00708-001,00708,001,18,Private Collection,38.741,test_external
+BraTS-GLI-00709-000,00709,000,18,Private Collection,101.59,test_external
+BraTS-GLI-00714-000,00714,000,18,Private Collection,212.918,test_external
+BraTS-GLI-00714-001,00714,001,18,Private Collection,215.017,test_external
+BraTS-GLI-00715-000,00715,000,18,Private Collection,66.459,test_external
+BraTS-GLI-00715-001,00715,001,18,Private Collection,64.458,test_external
+BraTS-GLI-00716-000,00716,000,18,Private Collection,32.77,test_external
+BraTS-GLI-00718-000,00718,000,18,Private Collection,137.296,test_external
+BraTS-GLI-00723-000,00723,000,18,Private Collection,83.044,test_external
+BraTS-GLI-00724-000,00724,000,18,Private Collection,118.763,test_external
+BraTS-GLI-00725-000,00725,000,18,Private Collection,95.323,test_external
+BraTS-GLI-00725-001,00725,001,18,Private Collection,126.883,test_external
+BraTS-GLI-00727-000,00727,000,18,Private Collection,107.808,test_external
+BraTS-GLI-00727-001,00727,001,18,Private Collection,134.013,test_external
+BraTS-GLI-00728-000,00728,000,18,Private Collection,34.062,test_external
+BraTS-GLI-00729-000,00729,000,18,Private Collection,16.357,test_external
+BraTS-GLI-00729-001,00729,001,18,Private Collection,13.036,test_external
+BraTS-GLI-00730-000,00730,000,18,Private Collection,78.169,test_external
+BraTS-GLI-00730-001,00730,001,18,Private Collection,93.679,test_external
+BraTS-GLI-00731-000,00731,000,18,Private Collection,11.479,test_external
+BraTS-GLI-00731-001,00731,001,18,Private Collection,23.091,test_external
+BraTS-GLI-00732-000,00732,000,18,Private Collection,6.046,test_external
+BraTS-GLI-00732-001,00732,001,18,Private Collection,2.818,test_external
+BraTS-GLI-00733-000,00733,000,18,Private Collection,81.813,test_external
+BraTS-GLI-00733-001,00733,001,18,Private Collection,7.048,test_external
+BraTS-GLI-00734-000,00734,000,18,Private Collection,183.832,test_external
+BraTS-GLI-00734-001,00734,001,18,Private Collection,207.853,test_external
+BraTS-GLI-00735-000,00735,000,18,Private Collection,29.76,test_external
+BraTS-GLI-00735-001,00735,001,18,Private Collection,33.56,test_external
+BraTS-GLI-00736-000,00736,000,18,Private Collection,44.711,test_external
+BraTS-GLI-00736-001,00736,001,18,Private Collection,65.119,test_external
+BraTS-GLI-00737-000,00737,000,18,Private Collection,24.279,test_external
+BraTS-GLI-00739-000,00739,000,18,Private Collection,225.157,test_external
+BraTS-GLI-00740-000,00740,000,18,Private Collection,94.723,test_external
+BraTS-GLI-00742-000,00742,000,18,Private Collection,179.271,test_external
+BraTS-GLI-00744-000,00744,000,18,Private Collection,84.172,test_external
+BraTS-GLI-00746-000,00746,000,18,Private Collection,18.763,test_external
+BraTS-GLI-00747-000,00747,000,18,Private Collection,69.487,test_external
+BraTS-GLI-00750-000,00750,000,18,Private Collection,50.924,test_external
+BraTS-GLI-00750-001,00750,001,18,Private Collection,112.521,test_external
+BraTS-GLI-00751-000,00751,000,18,Private Collection,69.756,test_external
+BraTS-GLI-00751-001,00751,001,18,Private Collection,53.342,test_external
+BraTS-GLI-00753-000,00753,000,18,Private Collection,6.88,test_external
+BraTS-GLI-00753-001,00753,001,18,Private Collection,2.808,test_external
+BraTS-GLI-00756-000,00756,000,18,Private Collection,127.864,test_external
+BraTS-GLI-00756-001,00756,001,18,Private Collection,131.652,test_external
+BraTS-GLI-00757-000,00757,000,18,Private Collection,66.997,test_external
+BraTS-GLI-00758-000,00758,000,18,Private Collection,24.883,test_external
+BraTS-GLI-00759-000,00759,000,18,Private Collection,114.907,test_external
+BraTS-GLI-00760-000,00760,000,18,Private Collection,161.575,test_external
+BraTS-GLI-00764-000,00764,000,18,Private Collection,88.252,test_external
+BraTS-GLI-00765-000,00765,000,18,Private Collection,110.073,test_external
+BraTS-GLI-00767-000,00767,000,18,Private Collection,93.379,test_external
+BraTS-GLI-00767-001,00767,001,18,Private Collection,91.089,test_external
+BraTS-GLI-00768-000,00768,000,18,Private Collection,109.201,test_external
+BraTS-GLI-00768-001,00768,001,18,Private Collection,110.422,test_external
+BraTS-GLI-00772-000,00772,000,18,Private Collection,10.479,test_external
+BraTS-GLI-00772-001,00772,001,18,Private Collection,29.156,test_external
+BraTS-GLI-00773-000,00773,000,18,Private Collection,107.856,test_external
+BraTS-GLI-00774-000,00774,000,18,Private Collection,151.721,test_external
+BraTS-GLI-00774-001,00774,001,18,Private Collection,164.812,test_external
+BraTS-GLI-00775-000,00775,000,18,Private Collection,55.46,test_external
+BraTS-GLI-00775-001,00775,001,18,Private Collection,45.324,test_external
+BraTS-GLI-00777-000,00777,000,18,Private Collection,113.353,test_external
+BraTS-GLI-00777-001,00777,001,18,Private Collection,139.052,test_external
+BraTS-GLI-00778-000,00778,000,18,Private Collection,48.475,test_external
+BraTS-GLI-00780-000,00780,000,21,Private Collection,122.732,train
+BraTS-GLI-00781-000,00781,000,21,Private Collection,127.058,train
+BraTS-GLI-00782-000,00782,000,21,Private Collection,41.846,train
+BraTS-GLI-00784-000,00784,000,21,Private Collection,206.391,train
+BraTS-GLI-00787-000,00787,000,21,Private Collection,158.352,train
+BraTS-GLI-00788-000,00788,000,21,Private Collection,19.983,test_internal
+BraTS-GLI-00789-000,00789,000,21,Private Collection,119.553,test_internal
+BraTS-GLI-00791-000,00791,000,21,Private Collection,155.578,train
+BraTS-GLI-00792-000,00792,000,21,Private Collection,250.448,val
+BraTS-GLI-00793-000,00793,000,21,Private Collection,196.119,train
+BraTS-GLI-00795-000,00795,000,21,Private Collection,32.152,train
+BraTS-GLI-00796-000,00796,000,21,Private Collection,88.202,train
+BraTS-GLI-00797-000,00797,000,21,Private Collection,202.204,test_internal
+BraTS-GLI-00799-000,00799,000,21,Private Collection,197.715,train
+BraTS-GLI-00800-000,00800,000,21,Private Collection,43.731,val
+BraTS-GLI-00801-000,00801,000,21,Private Collection,120.535,test_internal
+BraTS-GLI-00802-000,00802,000,21,Private Collection,12.441,train
+BraTS-GLI-00803-000,00803,000,21,Private Collection,183.151,train
+BraTS-GLI-00804-000,00804,000,21,Private Collection,211.976,train
+BraTS-GLI-00805-000,00805,000,21,Private Collection,85.169,train
+BraTS-GLI-00806-000,00806,000,21,Private Collection,136.876,train
+BraTS-GLI-00807-000,00807,000,21,Private Collection,143.608,train
+BraTS-GLI-00808-000,00808,000,21,Private Collection,163.326,train
+BraTS-GLI-00809-000,00809,000,21,Private Collection,182.713,train
+BraTS-GLI-00810-000,00810,000,21,Private Collection,137.145,train
+BraTS-GLI-00811-000,00811,000,21,Private Collection,117.869,train
+BraTS-GLI-00814-000,00814,000,21,Private Collection,129.868,test_internal
+BraTS-GLI-00816-000,00816,000,21,Private Collection,187.129,train
+BraTS-GLI-00818-000,00818,000,21,Private Collection,146.677,val
+BraTS-GLI-00819-000,00819,000,21,Private Collection,191.304,val
+BraTS-GLI-00820-000,00820,000,21,Private Collection,39.48,train
+BraTS-GLI-00823-000,00823,000,21,Private Collection,97.91,val
+BraTS-GLI-00824-000,00824,000,21,Private Collection,83.265,train
+BraTS-GLI-00828-000,00828,000,21,Private Collection,101.024,train
+BraTS-GLI-00830-000,00830,000,21,Private Collection,69.606,train
+BraTS-GLI-00831-000,00831,000,6,TCGA-GBM,42.233,train
+BraTS-GLI-00834-000,00834,000,1,Private Collection,73.399,train
+BraTS-GLI-00836-000,00836,000,1,Private Collection,21.894,train
+BraTS-GLI-00837-000,00837,000,1,Private Collection,24.696,val
+BraTS-GLI-00838-000,00838,000,1,Private Collection,127.577,train
+BraTS-GLI-00839-000,00839,000,1,Private Collection,15.799,train
+BraTS-GLI-00840-000,00840,000,1,Private Collection,121.324,val
+BraTS-GLI-00999-000,00999,000,5,TCGA-GBM,146.494,val
+BraTS-GLI-01000-000,01000,000,1,Private Collection,99.572,train
+BraTS-GLI-01001-000,01001,000,1,Private Collection,39.628,train
+BraTS-GLI-01002-000,01002,000,5,TCGA-GBM,66.802,train
+BraTS-GLI-01003-000,01003,000,5,TCGA-GBM,127.812,train
+BraTS-GLI-01004-000,01004,000,1,Private Collection,77.771,train
+BraTS-GLI-01005-000,01005,000,5,TCGA-GBM,107.328,test_internal
+BraTS-GLI-01007-000,01007,000,5,TCGA-GBM,55.781,train
+BraTS-GLI-01008-000,01008,000,1,Private Collection,42.17,train
+BraTS-GLI-01009-000,01009,000,5,TCGA-GBM,53.787,val
+BraTS-GLI-01010-000,01010,000,1,Private Collection,52.187,train
+BraTS-GLI-01011-000,01011,000,20,CPTAC-GBM,74.298,train
+BraTS-GLI-01012-000,01012,000,20,CPTAC-GBM,125.934,train
+BraTS-GLI-01013-000,01013,000,20,CPTAC-GBM,72.11,train
+BraTS-GLI-01014-000,01014,000,20,CPTAC-GBM,34.197,train
+BraTS-GLI-01015-000,01015,000,20,CPTAC-GBM,237.25,train
+BraTS-GLI-01016-000,01016,000,20,CPTAC-GBM,87.678,train
+BraTS-GLI-01017-000,01017,000,20,CPTAC-GBM,98.447,train
+BraTS-GLI-01018-000,01018,000,20,CPTAC-GBM,130.763,train
+BraTS-GLI-01019-000,01019,000,20,CPTAC-GBM,161.243,train
+BraTS-GLI-01020-000,01020,000,20,CPTAC-GBM,173.462,val
+BraTS-GLI-01021-000,01021,000,20,CPTAC-GBM,168.343,train
+BraTS-GLI-01022-000,01022,000,20,CPTAC-GBM,140.799,test_internal
+BraTS-GLI-01023-000,01023,000,20,CPTAC-GBM,91.161,train
+BraTS-GLI-01024-000,01024,000,20,CPTAC-GBM,51.39,test_internal
+BraTS-GLI-01025-000,01025,000,20,CPTAC-GBM,46.623,val
+BraTS-GLI-01026-000,01026,000,20,CPTAC-GBM,186.129,train
+BraTS-GLI-01027-000,01027,000,18,Private Collection,66.111,test_external
+BraTS-GLI-01027-001,01027,001,18,Private Collection,38.243,test_external
+BraTS-GLI-01028-000,01028,000,18,Private Collection,73.145,test_external
+BraTS-GLI-01029-000,01029,000,22,Private Collection,149.114,test_internal
+BraTS-GLI-01030-000,01030,000,22,Private Collection,130.628,train
+BraTS-GLI-01031-000,01031,000,22,Private Collection,29.084,train
+BraTS-GLI-01032-000,01032,000,22,Private Collection,155.033,val
+BraTS-GLI-01033-000,01033,000,22,Private Collection,81.366,train
+BraTS-GLI-01034-000,01034,000,1,Private Collection,31.542,train
+BraTS-GLI-01035-000,01035,000,18,Private Collection,3.745,test_external
+BraTS-GLI-01036-000,01036,000,1,Private Collection,14.83,train
+BraTS-GLI-01037-000,01037,000,1,Private Collection,129.038,val
+BraTS-GLI-01038-000,01038,000,1,Private Collection,78.007,train
+BraTS-GLI-01039-000,01039,000,1,Private Collection,14.95,test_internal
+BraTS-GLI-01040-000,01040,000,1,Private Collection,96.611,train
+BraTS-GLI-01041-000,01041,000,1,Private Collection,91.481,train
+BraTS-GLI-01042-000,01042,000,1,Private Collection,153.662,train
+BraTS-GLI-01043-000,01043,000,1,Private Collection,77.066,train
+BraTS-GLI-01044-000,01044,000,1,Private Collection,186.387,val
+BraTS-GLI-01045-000,01045,000,1,Private Collection,211.084,test_internal
+BraTS-GLI-01046-000,01046,000,1,Private Collection,95.466,val
+BraTS-GLI-01047-000,01047,000,1,Private Collection,143.733,train
+BraTS-GLI-01048-000,01048,000,1,Private Collection,56.831,val
+BraTS-GLI-01049-000,01049,000,1,Private Collection,57.78,train
+BraTS-GLI-01050-000,01050,000,1,Private Collection,34.159,test_internal
+BraTS-GLI-01051-000,01051,000,1,Private Collection,88.075,val
+BraTS-GLI-01052-000,01052,000,1,Private Collection,100.733,train
+BraTS-GLI-01053-000,01053,000,1,Private Collection,151.692,train
+BraTS-GLI-01054-000,01054,000,1,Private Collection,5.904,train
+BraTS-GLI-01055-000,01055,000,1,Private Collection,60.973,train
+BraTS-GLI-01056-000,01056,000,1,Private Collection,97.245,val
+BraTS-GLI-01057-000,01057,000,1,Private Collection,38.775,train
+BraTS-GLI-01058-000,01058,000,1,Private Collection,104.559,train
+BraTS-GLI-01059-000,01059,000,1,Private Collection,42.189,train
+BraTS-GLI-01060-000,01060,000,1,Private Collection,103.777,val
+BraTS-GLI-01061-000,01061,000,1,Private Collection,164.671,val
+BraTS-GLI-01062-000,01062,000,1,Private Collection,136.499,train
+BraTS-GLI-01063-000,01063,000,1,Private Collection,189.997,train
+BraTS-GLI-01064-000,01064,000,1,Private Collection,33.518,train
+BraTS-GLI-01065-000,01065,000,1,Private Collection,157.478,train
+BraTS-GLI-01066-000,01066,000,1,Private Collection,75.648,train
+BraTS-GLI-01067-000,01067,000,1,Private Collection,149.7,train
+BraTS-GLI-01068-000,01068,000,1,Private Collection,39.011,test_internal
+BraTS-GLI-01069-000,01069,000,1,Private Collection,136.069,train
+BraTS-GLI-01070-000,01070,000,1,Private Collection,149.284,test_internal
+BraTS-GLI-01071-000,01071,000,1,Private Collection,108.878,train
+BraTS-GLI-01072-000,01072,000,1,Private Collection,112.626,train
+BraTS-GLI-01073-000,01073,000,1,Private Collection,113.722,train
+BraTS-GLI-01074-000,01074,000,1,Private Collection,95.372,train
+BraTS-GLI-01075-000,01075,000,1,Private Collection,140.71,val
+BraTS-GLI-01076-000,01076,000,1,Private Collection,112.474,train
+BraTS-GLI-01077-000,01077,000,1,Private Collection,5.523,train
+BraTS-GLI-01078-000,01078,000,1,Private Collection,122.261,train
+BraTS-GLI-01079-000,01079,000,1,Private Collection,226.241,train
+BraTS-GLI-01080-000,01080,000,1,Private Collection,83.547,train
+BraTS-GLI-01081-000,01081,000,1,Private Collection,56.391,val
+BraTS-GLI-01082-000,01082,000,1,Private Collection,111.5,test_internal
+BraTS-GLI-01083-000,01083,000,1,Private Collection,119.484,test_internal
+BraTS-GLI-01084-000,01084,000,1,Private Collection,44.233,train
+BraTS-GLI-01085-000,01085,000,1,Private Collection,138.509,train
+BraTS-GLI-01086-000,01086,000,1,Private Collection,78.985,val
+BraTS-GLI-01087-000,01087,000,1,Private Collection,103.881,train
+BraTS-GLI-01088-000,01088,000,1,Private Collection,19.209,train
+BraTS-GLI-01089-000,01089,000,1,Private Collection,163.65,train
+BraTS-GLI-01090-000,01090,000,1,Private Collection,50.296,train
+BraTS-GLI-01091-000,01091,000,1,Private Collection,6.79,train
+BraTS-GLI-01092-000,01092,000,1,Private Collection,146.303,train
+BraTS-GLI-01093-000,01093,000,1,Private Collection,158.406,test_internal
+BraTS-GLI-01094-000,01094,000,1,Private Collection,121.785,test_internal
+BraTS-GLI-01095-000,01095,000,1,Private Collection,204.561,val
+BraTS-GLI-01096-000,01096,000,1,Private Collection,146.657,train
+BraTS-GLI-01097-000,01097,000,1,Private Collection,66.108,train
+BraTS-GLI-01098-000,01098,000,1,Private Collection,92.5,test_internal
+BraTS-GLI-01099-000,01099,000,1,Private Collection,74.023,val
+BraTS-GLI-01100-000,01100,000,1,Private Collection,80.148,train
+BraTS-GLI-01101-000,01101,000,1,Private Collection,179.829,train
+BraTS-GLI-01102-000,01102,000,1,Private Collection,22.655,test_internal
+BraTS-GLI-01103-000,01103,000,1,Private Collection,92.469,train
+BraTS-GLI-01104-000,01104,000,1,Private Collection,99.795,train
+BraTS-GLI-01105-000,01105,000,1,Private Collection,134.008,val
+BraTS-GLI-01106-000,01106,000,1,Private Collection,38.671,train
+BraTS-GLI-01107-000,01107,000,1,Private Collection,75.86,test_internal
+BraTS-GLI-01108-000,01108,000,1,Private Collection,7.468,train
+BraTS-GLI-01109-000,01109,000,1,Private Collection,60.13,train
+BraTS-GLI-01110-000,01110,000,1,Private Collection,42.216,test_internal
+BraTS-GLI-01111-000,01111,000,1,Private Collection,108.905,train
+BraTS-GLI-01112-000,01112,000,1,Private Collection,168.501,train
+BraTS-GLI-01113-000,01113,000,1,Private Collection,70.872,train
+BraTS-GLI-01114-000,01114,000,1,Private Collection,76.33,train
+BraTS-GLI-01115-000,01115,000,1,Private Collection,81.613,train
+BraTS-GLI-01116-000,01116,000,1,Private Collection,69.876,train
+BraTS-GLI-01117-000,01117,000,1,Private Collection,31.494,test_internal
+BraTS-GLI-01118-000,01118,000,1,Private Collection,46.298,train
+BraTS-GLI-01119-000,01119,000,1,Private Collection,42.706,train
+BraTS-GLI-01120-000,01120,000,1,Private Collection,111.497,val
+BraTS-GLI-01121-000,01121,000,1,Private Collection,174.423,test_internal
+BraTS-GLI-01122-000,01122,000,1,Private Collection,139.615,train
+BraTS-GLI-01123-000,01123,000,1,Private Collection,78.568,test_internal
+BraTS-GLI-01124-000,01124,000,1,Private Collection,43.553,train
+BraTS-GLI-01125-000,01125,000,1,Private Collection,161.907,train
+BraTS-GLI-01126-000,01126,000,1,Private Collection,88.866,train
+BraTS-GLI-01127-000,01127,000,1,Private Collection,58.697,train
+BraTS-GLI-01128-000,01128,000,1,Private Collection,26.807,train
+BraTS-GLI-01129-000,01129,000,1,Private Collection,74.772,test_internal
+BraTS-GLI-01130-000,01130,000,1,Private Collection,38.502,train
+BraTS-GLI-01131-000,01131,000,1,Private Collection,43.8,train
+BraTS-GLI-01132-000,01132,000,1,Private Collection,14.244,train
+BraTS-GLI-01133-000,01133,000,1,Private Collection,44.21,val
+BraTS-GLI-01134-000,01134,000,1,Private Collection,99.597,train
+BraTS-GLI-01135-000,01135,000,1,Private Collection,136.574,train
+BraTS-GLI-01136-000,01136,000,1,Private Collection,174.894,train
+BraTS-GLI-01137-000,01137,000,1,Private Collection,39.841,test_internal
+BraTS-GLI-01138-000,01138,000,1,Private Collection,134.095,train
+BraTS-GLI-01139-000,01139,000,11,TCGA-GBM,138.051,train
+BraTS-GLI-01140-000,01140,000,11,TCGA-GBM,87.193,train
+BraTS-GLI-01141-000,01141,000,11,TCGA-GBM,156.606,train
+BraTS-GLI-01142-000,01142,000,11,TCGA-GBM,163.612,val
+BraTS-GLI-01143-000,01143,000,11,TCGA-GBM,172.673,train
+BraTS-GLI-01144-000,01144,000,11,TCGA-GBM,82.023,train
+BraTS-GLI-01145-000,01145,000,11,TCGA-GBM,122.734,test_internal
+BraTS-GLI-01146-000,01146,000,11,TCGA-GBM,119.314,train
+BraTS-GLI-01147-000,01147,000,23,Private Collection,11.89,train
+BraTS-GLI-01148-000,01148,000,23,Private Collection,105.753,train
+BraTS-GLI-01149-000,01149,000,23,Private Collection,21.413,train
+BraTS-GLI-01150-000,01150,000,23,Private Collection,96.481,train
+BraTS-GLI-01151-000,01151,000,4,Private Collection,127.133,train
+BraTS-GLI-01152-000,01152,000,4,Private Collection,13.806,train
+BraTS-GLI-01153-000,01153,000,18,Private Collection,168.082,test_external
+BraTS-GLI-01154-000,01154,000,18,Private Collection,14.911,test_external
+BraTS-GLI-01155-000,01155,000,18,Private Collection,196.777,test_external
+BraTS-GLI-01156-000,01156,000,18,Private Collection,103.154,test_external
+BraTS-GLI-01157-000,01157,000,18,Private Collection,112.339,test_external
+BraTS-GLI-01158-000,01158,000,18,Private Collection,108.343,test_external
+BraTS-GLI-01159-000,01159,000,18,Private Collection,25.809,test_external
+BraTS-GLI-01160-000,01160,000,18,Private Collection,126.699,test_external
+BraTS-GLI-01160-001,01160,001,18,Private Collection,133.158,test_external
+BraTS-GLI-01161-000,01161,000,18,Private Collection,109.939,test_external
+BraTS-GLI-01162-000,01162,000,23,Private Collection,118.781,train
+BraTS-GLI-01163-000,01163,000,19,ACRIN-FMISO-Brain (ACRIN 6684),72.125,train
+BraTS-GLI-01164-000,01164,000,19,ACRIN-FMISO-Brain (ACRIN 6684),79.746,train
+BraTS-GLI-01165-000,01165,000,19,ACRIN-FMISO-Brain (ACRIN 6684),72.263,train
+BraTS-GLI-01166-000,01166,000,19,ACRIN-FMISO-Brain (ACRIN 6684),31.56,train
+BraTS-GLI-01167-000,01167,000,4,Private Collection,100.253,test_internal
+BraTS-GLI-01168-000,01168,000,4,Private Collection,64.411,val
+BraTS-GLI-01169-000,01169,000,4,Private Collection,140.258,train
+BraTS-GLI-01170-000,01170,000,4,Private Collection,102.231,train
+BraTS-GLI-01171-000,01171,000,4,Private Collection,141.749,train
+BraTS-GLI-01172-000,01172,000,4,Private Collection,114.3,val
+BraTS-GLI-01173-000,01173,000,4,Private Collection,66.357,train
+BraTS-GLI-01174-000,01174,000,4,Private Collection,85.983,train
+BraTS-GLI-01175-000,01175,000,4,Private Collection,185.687,val
+BraTS-GLI-01176-000,01176,000,4,Private Collection,74.456,train
+BraTS-GLI-01177-000,01177,000,4,Private Collection,251.739,train
+BraTS-GLI-01178-000,01178,000,4,Private Collection,31.513,train
+BraTS-GLI-01179-000,01179,000,4,Private Collection,105.314,train
+BraTS-GLI-01180-000,01180,000,4,Private Collection,123.967,train
+BraTS-GLI-01181-000,01181,000,4,Private Collection,34.275,train
+BraTS-GLI-01182-000,01182,000,4,Private Collection,186.895,train
+BraTS-GLI-01183-000,01183,000,4,Private Collection,124.5,train
+BraTS-GLI-01184-000,01184,000,4,Private Collection,32.522,val
+BraTS-GLI-01185-000,01185,000,4,Private Collection,106.514,test_internal
+BraTS-GLI-01186-000,01186,000,4,Private Collection,32.335,test_internal
+BraTS-GLI-01187-000,01187,000,4,Private Collection,41.331,train
+BraTS-GLI-01188-000,01188,000,4,Private Collection,147.615,train
+BraTS-GLI-01189-000,01189,000,4,Private Collection,114.711,train
+BraTS-GLI-01190-000,01190,000,4,Private Collection,147.227,train
+BraTS-GLI-01191-000,01191,000,4,Private Collection,138.962,test_internal
+BraTS-GLI-01192-000,01192,000,4,Private Collection,169.214,train
+BraTS-GLI-01193-000,01193,000,4,Private Collection,83.729,train
+BraTS-GLI-01194-000,01194,000,4,Private Collection,136.102,test_internal
+BraTS-GLI-01195-000,01195,000,4,Private Collection,129.183,train
+BraTS-GLI-01196-000,01196,000,4,Private Collection,66.141,val
+BraTS-GLI-01197-000,01197,000,4,Private Collection,111.154,train
+BraTS-GLI-01198-000,01198,000,4,Private Collection,124.307,val
+BraTS-GLI-01199-000,01199,000,4,Private Collection,150.096,train
+BraTS-GLI-01200-000,01200,000,4,Private Collection,81.752,train
+BraTS-GLI-01201-000,01201,000,4,Private Collection,99.343,train
+BraTS-GLI-01202-000,01202,000,1,Private Collection,211.979,train
+BraTS-GLI-01203-000,01203,000,1,Private Collection,67.008,train
+BraTS-GLI-01204-000,01204,000,1,Private Collection,29.807,train
+BraTS-GLI-01205-000,01205,000,1,Private Collection,21.963,train
+BraTS-GLI-01206-000,01206,000,1,Private Collection,139.23,train
+BraTS-GLI-01207-000,01207,000,1,Private Collection,39.772,test_internal
+BraTS-GLI-01208-000,01208,000,1,Private Collection,33.446,train
+BraTS-GLI-01209-000,01209,000,1,Private Collection,183.094,train
+BraTS-GLI-01210-000,01210,000,1,Private Collection,44.582,test_internal
+BraTS-GLI-01211-000,01211,000,1,Private Collection,55.13,test_internal
+BraTS-GLI-01212-000,01212,000,1,Private Collection,32.051,train
+BraTS-GLI-01213-000,01213,000,1,Private Collection,46.339,train
+BraTS-GLI-01214-000,01214,000,1,Private Collection,80.396,train
+BraTS-GLI-01215-000,01215,000,1,Private Collection,125.287,train
+BraTS-GLI-01216-000,01216,000,1,Private Collection,127.189,train
+BraTS-GLI-01217-000,01217,000,1,Private Collection,100.758,train
+BraTS-GLI-01218-000,01218,000,1,Private Collection,45.118,train
+BraTS-GLI-01219-000,01219,000,1,Private Collection,130.34,test_internal
+BraTS-GLI-01220-000,01220,000,1,Private Collection,32.059,train
+BraTS-GLI-01221-000,01221,000,1,Private Collection,175.675,train
+BraTS-GLI-01222-000,01222,000,1,Private Collection,36.858,val
+BraTS-GLI-01223-000,01223,000,1,Private Collection,68.118,train
+BraTS-GLI-01224-000,01224,000,1,Private Collection,41.124,train
+BraTS-GLI-01225-000,01225,000,1,Private Collection,149.586,train
+BraTS-GLI-01226-000,01226,000,1,Private Collection,95.627,train
+BraTS-GLI-01227-000,01227,000,1,Private Collection,73.437,train
+BraTS-GLI-01228-000,01228,000,1,Private Collection,180.618,train
+BraTS-GLI-01229-000,01229,000,1,Private Collection,66.648,train
+BraTS-GLI-01230-000,01230,000,1,Private Collection,20.935,val
+BraTS-GLI-01231-000,01231,000,1,Private Collection,62.354,train
+BraTS-GLI-01232-000,01232,000,1,Private Collection,99.909,train
+BraTS-GLI-01233-000,01233,000,1,Private Collection,87.609,train
+BraTS-GLI-01234-000,01234,000,1,Private Collection,26.5,train
+BraTS-GLI-01235-000,01235,000,1,Private Collection,122.656,train
+BraTS-GLI-01236-000,01236,000,1,Private Collection,91.573,train
+BraTS-GLI-01237-000,01237,000,1,Private Collection,78.815,test_internal
+BraTS-GLI-01238-000,01238,000,1,Private Collection,100.879,test_internal
+BraTS-GLI-01239-000,01239,000,1,Private Collection,51.853,val
+BraTS-GLI-01240-000,01240,000,1,Private Collection,36.342,train
+BraTS-GLI-01241-000,01241,000,1,Private Collection,132.682,train
+BraTS-GLI-01242-000,01242,000,1,Private Collection,80.574,train
+BraTS-GLI-01243-000,01243,000,1,Private Collection,55.364,val
+BraTS-GLI-01244-000,01244,000,1,Private Collection,91.132,test_internal
+BraTS-GLI-01245-000,01245,000,1,Private Collection,91.646,train
+BraTS-GLI-01246-000,01246,000,1,Private Collection,103.768,train
+BraTS-GLI-01247-000,01247,000,1,Private Collection,25.918,train
+BraTS-GLI-01248-000,01248,000,1,Private Collection,87.324,test_internal
+BraTS-GLI-01249-000,01249,000,1,Private Collection,20.876,train
+BraTS-GLI-01250-000,01250,000,1,Private Collection,65.993,train
+BraTS-GLI-01251-000,01251,000,1,Private Collection,142.132,train
+BraTS-GLI-01252-000,01252,000,1,Private Collection,13.459,train
+BraTS-GLI-01253-000,01253,000,1,Private Collection,95.815,train
+BraTS-GLI-01254-000,01254,000,1,Private Collection,79.531,train
+BraTS-GLI-01255-000,01255,000,1,Private Collection,7.513,train
+BraTS-GLI-01256-000,01256,000,1,Private Collection,135.252,train
+BraTS-GLI-01257-000,01257,000,1,Private Collection,24.955,train
+BraTS-GLI-01258-000,01258,000,1,Private Collection,59.246,train
+BraTS-GLI-01259-000,01259,000,1,Private Collection,71.751,train
+BraTS-GLI-01260-000,01260,000,1,Private Collection,130.505,train
+BraTS-GLI-01261-000,01261,000,1,Private Collection,63.159,val
+BraTS-GLI-01262-000,01262,000,1,Private Collection,160.01,test_internal
+BraTS-GLI-01263-000,01263,000,1,Private Collection,57.83,train
+BraTS-GLI-01264-000,01264,000,1,Private Collection,24.143,val
+BraTS-GLI-01265-000,01265,000,1,Private Collection,58.208,train
+BraTS-GLI-01266-000,01266,000,1,Private Collection,154.279,train
+BraTS-GLI-01267-000,01267,000,1,Private Collection,89.189,train
+BraTS-GLI-01268-000,01268,000,1,Private Collection,44.519,train
+BraTS-GLI-01269-000,01269,000,1,Private Collection,76.789,train
+BraTS-GLI-01270-000,01270,000,1,Private Collection,185.137,train
+BraTS-GLI-01271-000,01271,000,1,Private Collection,42.204,train
+BraTS-GLI-01272-000,01272,000,1,Private Collection,50.183,test_internal
+BraTS-GLI-01273-000,01273,000,1,Private Collection,7.285,train
+BraTS-GLI-01274-000,01274,000,1,Private Collection,43.464,train
+BraTS-GLI-01275-000,01275,000,1,Private Collection,31.532,train
+BraTS-GLI-01276-000,01276,000,1,Private Collection,10.101,train
+BraTS-GLI-01277-000,01277,000,1,Private Collection,73.658,train
+BraTS-GLI-01278-000,01278,000,1,Private Collection,34.311,val
+BraTS-GLI-01279-000,01279,000,1,Private Collection,15.718,test_internal
+BraTS-GLI-01280-000,01280,000,1,Private Collection,170.359,train
+BraTS-GLI-01281-000,01281,000,5,TCGA-GBM,154.508,train
+BraTS-GLI-01282-000,01282,000,5,TCGA-GBM,125.37,train
+BraTS-GLI-01283-000,01283,000,5,TCGA-GBM,143.759,train
+BraTS-GLI-01284-000,01284,000,5,TCGA-GBM,163.378,train
+BraTS-GLI-01285-000,01285,000,1,Private Collection,108.359,train
+BraTS-GLI-01286-000,01286,000,1,Private Collection,100.724,train
+BraTS-GLI-01287-000,01287,000,1,Private Collection,90.607,test_internal
+BraTS-GLI-01288-000,01288,000,1,Private Collection,123.632,train
+BraTS-GLI-01289-000,01289,000,5,TCGA-GBM,99.859,train
+BraTS-GLI-01290-000,01290,000,5,TCGA-GBM,37.828,train
+BraTS-GLI-01291-000,01291,000,5,TCGA-GBM,105.852,val
+BraTS-GLI-01292-000,01292,000,5,TCGA-GBM,92.661,train
+BraTS-GLI-01293-000,01293,000,1,Private Collection,129.521,val
+BraTS-GLI-01294-000,01294,000,1,Private Collection,76.427,val
+BraTS-GLI-01295-000,01295,000,1,Private Collection,38.684,train
+BraTS-GLI-01296-000,01296,000,6,TCGA-GBM,122.929,train
+BraTS-GLI-01297-000,01297,000,6,TCGA-GBM,67.704,train
+BraTS-GLI-01298-000,01298,000,6,TCGA-GBM,97.135,train
+BraTS-GLI-01299-000,01299,000,1,Private Collection,165.681,train
+BraTS-GLI-01300-000,01300,000,6,TCGA-GBM,45.281,train
+BraTS-GLI-01301-000,01301,000,1,Private Collection,7.621,test_internal
+BraTS-GLI-01302-000,01302,000,6,TCGA-GBM,150.805,train
+BraTS-GLI-01303-000,01303,000,6,TCGA-GBM,110.151,train
+BraTS-GLI-01304-000,01304,000,1,Private Collection,94.933,train
+BraTS-GLI-01305-000,01305,000,1,Private Collection,94.46,val
+BraTS-GLI-01306-000,01306,000,1,Private Collection,56.169,train
+BraTS-GLI-01307-000,01307,000,1,Private Collection,176.02,val
+BraTS-GLI-01308-000,01308,000,1,Private Collection,6.52,test_internal
+BraTS-GLI-01309-000,01309,000,1,Private Collection,67.291,test_internal
+BraTS-GLI-01310-000,01310,000,1,Private Collection,46.457,train
+BraTS-GLI-01311-000,01311,000,1,Private Collection,97.479,train
+BraTS-GLI-01312-000,01312,000,1,Private Collection,82.915,test_internal
+BraTS-GLI-01313-000,01313,000,1,Private Collection,182.014,train
+BraTS-GLI-01314-000,01314,000,1,Private Collection,70.433,train
+BraTS-GLI-01315-000,01315,000,1,Private Collection,135.03,train
+BraTS-GLI-01316-000,01316,000,1,Private Collection,134.387,val
+BraTS-GLI-01317-000,01317,000,1,Private Collection,126.608,train
+BraTS-GLI-01318-000,01318,000,1,Private Collection,39.996,train
+BraTS-GLI-01319-000,01319,000,1,Private Collection,65.321,val
+BraTS-GLI-01320-000,01320,000,1,Private Collection,261.373,val
+BraTS-GLI-01321-000,01321,000,1,Private Collection,128.82,train
+BraTS-GLI-01322-000,01322,000,1,Private Collection,16.323,test_internal
+BraTS-GLI-01323-000,01323,000,1,Private Collection,86.818,train
+BraTS-GLI-01324-000,01324,000,1,Private Collection,284.681,test_internal
+BraTS-GLI-01325-000,01325,000,1,Private Collection,130.959,val
+BraTS-GLI-01326-000,01326,000,1,Private Collection,215.769,train
+BraTS-GLI-01327-000,01327,000,1,Private Collection,11.932,train
+BraTS-GLI-01328-000,01328,000,1,Private Collection,121.908,train
+BraTS-GLI-01329-000,01329,000,1,Private Collection,55.916,val
+BraTS-GLI-01330-000,01330,000,1,Private Collection,55.536,test_internal
+BraTS-GLI-01331-000,01331,000,1,Private Collection,82.008,train
+BraTS-GLI-01332-000,01332,000,1,Private Collection,74.506,train
+BraTS-GLI-01333-000,01333,000,1,Private Collection,4.83,test_internal
+BraTS-GLI-01334-000,01334,000,1,Private Collection,59.765,train
+BraTS-GLI-01335-000,01335,000,1,Private Collection,148.522,val
+BraTS-GLI-01336-000,01336,000,1,Private Collection,50.014,train
+BraTS-GLI-01337-000,01337,000,1,Private Collection,75.919,val
+BraTS-GLI-01338-000,01338,000,1,Private Collection,97.565,train
+BraTS-GLI-01339-000,01339,000,1,Private Collection,130.632,train
+BraTS-GLI-01340-000,01340,000,1,Private Collection,31.705,train
+BraTS-GLI-01341-000,01341,000,1,Private Collection,3.34,train
+BraTS-GLI-01342-000,01342,000,1,Private Collection,67.771,train
+BraTS-GLI-01343-000,01343,000,1,Private Collection,162.937,train
+BraTS-GLI-01344-000,01344,000,1,Private Collection,10.78,train
+BraTS-GLI-01345-000,01345,000,1,Private Collection,63.205,train
+BraTS-GLI-01346-000,01346,000,1,Private Collection,163.432,train
+BraTS-GLI-01347-000,01347,000,1,Private Collection,31.162,train
+BraTS-GLI-01348-000,01348,000,1,Private Collection,35.578,val
+BraTS-GLI-01349-000,01349,000,1,Private Collection,9.993,val
+BraTS-GLI-01350-000,01350,000,1,Private Collection,25.783,train
+BraTS-GLI-01351-000,01351,000,1,Private Collection,114.686,train
+BraTS-GLI-01352-000,01352,000,1,Private Collection,60.238,train
+BraTS-GLI-01353-000,01353,000,1,Private Collection,43.858,val
+BraTS-GLI-01354-000,01354,000,1,Private Collection,61.579,train
+BraTS-GLI-01355-000,01355,000,1,Private Collection,111.09,train
+BraTS-GLI-01356-000,01356,000,1,Private Collection,139.471,train
+BraTS-GLI-01357-000,01357,000,1,Private Collection,90.45,test_internal
+BraTS-GLI-01358-000,01358,000,1,Private Collection,154.018,train
+BraTS-GLI-01359-000,01359,000,1,Private Collection,48.979,train
+BraTS-GLI-01360-000,01360,000,1,Private Collection,155.18,train
+BraTS-GLI-01361-000,01361,000,1,Private Collection,113.518,train
+BraTS-GLI-01362-000,01362,000,1,Private Collection,140.999,train
+BraTS-GLI-01363-000,01363,000,1,Private Collection,6.664,train
+BraTS-GLI-01364-000,01364,000,1,Private Collection,49.696,train
+BraTS-GLI-01365-000,01365,000,1,Private Collection,27.625,train
+BraTS-GLI-01366-000,01366,000,1,Private Collection,15.026,train
+BraTS-GLI-01367-000,01367,000,1,Private Collection,41.17,val
+BraTS-GLI-01368-000,01368,000,1,Private Collection,190.65,train
+BraTS-GLI-01369-000,01369,000,1,Private Collection,56.813,val
+BraTS-GLI-01370-000,01370,000,1,Private Collection,76.764,train
+BraTS-GLI-01371-000,01371,000,1,Private Collection,172.295,train
+BraTS-GLI-01372-000,01372,000,1,Private Collection,24.729,val
+BraTS-GLI-01373-000,01373,000,1,Private Collection,80.004,train
+BraTS-GLI-01374-000,01374,000,1,Private Collection,140.459,val
+BraTS-GLI-01375-000,01375,000,1,Private Collection,44.703,test_internal
+BraTS-GLI-01376-000,01376,000,1,Private Collection,55.211,train
+BraTS-GLI-01377-000,01377,000,1,Private Collection,108.981,train
+BraTS-GLI-01378-000,01378,000,1,Private Collection,172.317,val
+BraTS-GLI-01379-000,01379,000,1,Private Collection,58.929,train
+BraTS-GLI-01380-000,01380,000,1,Private Collection,70.109,val
+BraTS-GLI-01381-000,01381,000,1,Private Collection,118.517,val
+BraTS-GLI-01382-000,01382,000,1,Private Collection,41.918,test_internal
+BraTS-GLI-01383-000,01383,000,1,Private Collection,92.278,train
+BraTS-GLI-01384-000,01384,000,1,Private Collection,111.382,train
+BraTS-GLI-01385-000,01385,000,1,Private Collection,146.347,test_internal
+BraTS-GLI-01386-000,01386,000,1,Private Collection,176.059,train
+BraTS-GLI-01387-000,01387,000,1,Private Collection,92.297,train
+BraTS-GLI-01388-000,01388,000,1,Private Collection,151.417,test_internal
+BraTS-GLI-01389-000,01389,000,1,Private Collection,20.653,train
+BraTS-GLI-01390-000,01390,000,1,Private Collection,52.724,train
+BraTS-GLI-01391-000,01391,000,1,Private Collection,124.002,val
+BraTS-GLI-01392-000,01392,000,1,Private Collection,37.644,train
+BraTS-GLI-01393-000,01393,000,1,Private Collection,66.727,train
+BraTS-GLI-01394-000,01394,000,1,Private Collection,52.232,train
+BraTS-GLI-01395-000,01395,000,1,Private Collection,22.85,train
+BraTS-GLI-01396-000,01396,000,1,Private Collection,84.001,test_internal
+BraTS-GLI-01397-000,01397,000,1,Private Collection,63.983,train
+BraTS-GLI-01398-000,01398,000,1,Private Collection,42.3,train
+BraTS-GLI-01399-000,01399,000,1,Private Collection,29.88,val
+BraTS-GLI-01400-000,01400,000,1,Private Collection,153.838,train
+BraTS-GLI-01401-000,01401,000,1,Private Collection,161.45,train
+BraTS-GLI-01402-000,01402,000,1,Private Collection,75.231,train
+BraTS-GLI-01403-000,01403,000,1,Private Collection,146.33,train
+BraTS-GLI-01404-000,01404,000,1,Private Collection,22.551,train
+BraTS-GLI-01405-000,01405,000,1,Private Collection,10.951,train
+BraTS-GLI-01406-000,01406,000,1,Private Collection,162.577,val
+BraTS-GLI-01407-000,01407,000,1,Private Collection,10.186,train
+BraTS-GLI-01408-000,01408,000,1,Private Collection,45.408,train
+BraTS-GLI-01409-000,01409,000,1,Private Collection,38.696,train
+BraTS-GLI-01410-000,01410,000,1,Private Collection,93.395,train
+BraTS-GLI-01411-000,01411,000,2,priorToBraTS2017,111.724,train
+BraTS-GLI-01412-000,01412,000,2,priorToBraTS2017,63.061,train
+BraTS-GLI-01413-000,01413,000,2,priorToBraTS2017,173.927,train
+BraTS-GLI-01414-000,01414,000,2,priorToBraTS2017,120.654,train
+BraTS-GLI-01415-000,01415,000,2,priorToBraTS2017,80.679,train
+BraTS-GLI-01416-000,01416,000,2,priorToBraTS2017,217.356,train
+BraTS-GLI-01417-000,01417,000,17,priorToBraTS2017,61.085,val
+BraTS-GLI-01418-000,01418,000,17,priorToBraTS2017,187.569,val
+BraTS-GLI-01419-000,01419,000,17,priorToBraTS2017,210.26,test_internal
+BraTS-GLI-01420-000,01420,000,17,priorToBraTS2017,20.487,train
+BraTS-GLI-01421-000,01421,000,17,priorToBraTS2017,137.297,train
+BraTS-GLI-01422-000,01422,000,17,priorToBraTS2017,21.607,train
+BraTS-GLI-01423-000,01423,000,17,priorToBraTS2017,12.969,test_internal
+BraTS-GLI-01424-000,01424,000,17,priorToBraTS2017,147.785,train
+BraTS-GLI-01425-000,01425,000,17,priorToBraTS2017,198.692,train
+BraTS-GLI-01426-000,01426,000,3,priorToBraTS2017,82.709,train
+BraTS-GLI-01427-000,01427,000,3,priorToBraTS2017,100.873,val
+BraTS-GLI-01428-000,01428,000,3,priorToBraTS2017,139.254,train
+BraTS-GLI-01429-000,01429,000,3,priorToBraTS2017,149.341,train
+BraTS-GLI-01430-000,01430,000,3,priorToBraTS2017,256.849,test_internal
+BraTS-GLI-01431-000,01431,000,3,priorToBraTS2017,49.639,train
+BraTS-GLI-01432-000,01432,000,3,priorToBraTS2017,248.232,val
+BraTS-GLI-01433-000,01433,000,3,priorToBraTS2017,64.107,test_internal
+BraTS-GLI-01434-000,01434,000,3,priorToBraTS2017,30.44,train
+BraTS-GLI-01435-000,01435,000,3,priorToBraTS2017,25.624,test_internal
+BraTS-GLI-01436-000,01436,000,3,priorToBraTS2017,61.746,train
+BraTS-GLI-01437-000,01437,000,3,priorToBraTS2017,53.27,train
+BraTS-GLI-01438-000,01438,000,3,priorToBraTS2017,79.615,train
+BraTS-GLI-01439-000,01439,000,3,priorToBraTS2017,18.89,train
+BraTS-GLI-01440-000,01440,000,3,priorToBraTS2017,35.439,val
+BraTS-GLI-01441-000,01441,000,6,TCGA-GBM,130.288,val
+BraTS-GLI-01442-000,01442,000,6,TCGA-GBM,99.624,train
+BraTS-GLI-01443-000,01443,000,6,TCGA-GBM,50.735,train
+BraTS-GLI-01444-000,01444,000,6,TCGA-GBM,168.187,train
+BraTS-GLI-01445-000,01445,000,6,TCGA-GBM,131.589,train
+BraTS-GLI-01446-000,01446,000,6,TCGA-GBM,107.194,train
+BraTS-GLI-01447-000,01447,000,6,TCGA-GBM,81.847,test_internal
+BraTS-GLI-01448-000,01448,000,6,TCGA-GBM,44.798,train
+BraTS-GLI-01449-000,01449,000,6,TCGA-GBM,97.212,train
+BraTS-GLI-01450-000,01450,000,6,TCGA-GBM,89.516,test_internal
+BraTS-GLI-01451-000,01451,000,6,TCGA-GBM,19.075,train
+BraTS-GLI-01452-000,01452,000,6,TCGA-GBM,31.109,train
+BraTS-GLI-01453-000,01453,000,6,TCGA-GBM,23.456,train
+BraTS-GLI-01454-000,01454,000,6,TCGA-GBM,59.206,val
+BraTS-GLI-01455-000,01455,000,6,TCGA-GBM,175.646,val
+BraTS-GLI-01456-000,01456,000,7,TCGA-GBM,110.21,test_internal
+BraTS-GLI-01457-000,01457,000,7,TCGA-GBM,66.672,train
+BraTS-GLI-01458-000,01458,000,7,TCGA-GBM,60.356,train
+BraTS-GLI-01459-000,01459,000,7,TCGA-GBM,21.984,train
+BraTS-GLI-01460-000,01460,000,7,TCGA-GBM,111.312,val
+BraTS-GLI-01461-000,01461,000,7,TCGA-GBM,77.278,train
+BraTS-GLI-01462-000,01462,000,7,TCGA-GBM,117.937,train
+BraTS-GLI-01463-000,01463,000,7,TCGA-GBM,161.557,train
+BraTS-GLI-01464-000,01464,000,7,TCGA-GBM,30.49,train
+BraTS-GLI-01465-000,01465,000,7,TCGA-GBM,159.632,train
+BraTS-GLI-01466-000,01466,000,7,TCGA-GBM,148.03,val
+BraTS-GLI-01467-000,01467,000,7,TCGA-GBM,206.134,test_internal
+BraTS-GLI-01468-000,01468,000,8,TCGA-GBM,69.628,train
+BraTS-GLI-01469-000,01469,000,8,TCGA-GBM,52.716,train
+BraTS-GLI-01470-000,01470,000,8,TCGA-GBM,73.827,test_internal
+BraTS-GLI-01471-000,01471,000,9,TCGA-GBM,200.621,val
+BraTS-GLI-01472-000,01472,000,10,TCGA-GBM,54.958,train
+BraTS-GLI-01473-000,01473,000,10,TCGA-GBM,156.762,train
+BraTS-GLI-01474-000,01474,000,11,TCGA-GBM,70.781,test_internal
+BraTS-GLI-01475-000,01475,000,11,TCGA-GBM,204.242,train
+BraTS-GLI-01476-000,01476,000,12,TCGA-LGG,51.173,val
+BraTS-GLI-01477-000,01477,000,12,TCGA-LGG,195.433,test_internal
+BraTS-GLI-01478-000,01478,000,12,TCGA-LGG,230.882,train
+BraTS-GLI-01479-000,01479,000,12,TCGA-LGG,190.251,train
+BraTS-GLI-01480-000,01480,000,12,TCGA-LGG,34.7,train
+BraTS-GLI-01481-000,01481,000,12,TCGA-LGG,56.512,train
+BraTS-GLI-01482-000,01482,000,12,TCGA-LGG,30.073,test_internal
+BraTS-GLI-01483-000,01483,000,12,TCGA-LGG,107.864,train
+BraTS-GLI-01484-000,01484,000,12,TCGA-LGG,162.703,val
+BraTS-GLI-01485-000,01485,000,12,TCGA-LGG,39.237,train
+BraTS-GLI-01486-000,01486,000,12,TCGA-LGG,143.067,train
+BraTS-GLI-01487-000,01487,000,13,TCGA-LGG,85.121,test_internal
+BraTS-GLI-01488-000,01488,000,13,TCGA-LGG,46.436,train
+BraTS-GLI-01489-000,01489,000,13,TCGA-LGG,196.181,train
+BraTS-GLI-01490-000,01490,000,13,TCGA-LGG,113.289,train
+BraTS-GLI-01491-000,01491,000,13,TCGA-LGG,23.844,train
+BraTS-GLI-01492-000,01492,000,13,TCGA-LGG,49.01,test_internal
+BraTS-GLI-01493-000,01493,000,13,TCGA-LGG,77.001,train
+BraTS-GLI-01494-000,01494,000,13,TCGA-LGG,191.547,train
+BraTS-GLI-01495-000,01495,000,13,TCGA-LGG,220.284,train
+BraTS-GLI-01496-000,01496,000,13,TCGA-LGG,218.263,train
+BraTS-GLI-01497-000,01497,000,13,TCGA-LGG,77.02,train
+BraTS-GLI-01498-000,01498,000,13,TCGA-LGG,298.075,train
+BraTS-GLI-01499-000,01499,000,13,TCGA-LGG,82.814,train
+BraTS-GLI-01500-000,01500,000,13,TCGA-LGG,25.293,val
+BraTS-GLI-01501-000,01501,000,13,TCGA-LGG,162.105,train
+BraTS-GLI-01502-000,01502,000,13,TCGA-LGG,74.866,val
+BraTS-GLI-01503-000,01503,000,13,TCGA-LGG,45.69,train
+BraTS-GLI-01504-000,01504,000,13,TCGA-LGG,111.018,train
+BraTS-GLI-01505-000,01505,000,13,TCGA-LGG,95.449,train
+BraTS-GLI-01506-000,01506,000,13,TCGA-LGG,173.216,train
+BraTS-GLI-01507-000,01507,000,13,TCGA-LGG,115.617,train
+BraTS-GLI-01508-000,01508,000,13,TCGA-LGG,35.851,train
+BraTS-GLI-01509-000,01509,000,13,TCGA-LGG,31.17,val
+BraTS-GLI-01510-000,01510,000,13,TCGA-LGG,125.421,test_internal
+BraTS-GLI-01511-000,01511,000,13,TCGA-LGG,180.724,val
+BraTS-GLI-01512-000,01512,000,13,TCGA-LGG,147.787,test_internal
+BraTS-GLI-01513-000,01513,000,13,TCGA-LGG,202.427,train
+BraTS-GLI-01514-000,01514,000,13,TCGA-LGG,157.275,train
+BraTS-GLI-01515-000,01515,000,13,TCGA-LGG,175.367,train
+BraTS-GLI-01516-000,01516,000,13,TCGA-LGG,30.323,train
+BraTS-GLI-01517-000,01517,000,13,TCGA-LGG,158.539,val
+BraTS-GLI-01518-000,01518,000,13,TCGA-LGG,171.033,train
+BraTS-GLI-01519-000,01519,000,13,TCGA-LGG,27.311,test_internal
+BraTS-GLI-01520-000,01520,000,13,TCGA-LGG,34.226,train
+BraTS-GLI-01521-000,01521,000,13,TCGA-LGG,231.951,train
+BraTS-GLI-01522-000,01522,000,14,TCGA-LGG,20.725,train
+BraTS-GLI-01523-000,01523,000,14,TCGA-LGG,212.186,train
+BraTS-GLI-01524-000,01524,000,14,TCGA-LGG,116.994,train
+BraTS-GLI-01525-000,01525,000,14,TCGA-LGG,37.466,train
+BraTS-GLI-01526-000,01526,000,14,TCGA-LGG,65.338,train
+BraTS-GLI-01527-000,01527,000,14,TCGA-LGG,87.527,train
+BraTS-GLI-01528-000,01528,000,15,TCGA-LGG,232.098,test_internal
+BraTS-GLI-01529-000,01529,000,15,TCGA-LGG,68.293,train
+BraTS-GLI-01530-000,01530,000,15,TCGA-LGG,17.082,test_internal
+BraTS-GLI-01531-000,01531,000,15,TCGA-LGG,125.353,train
+BraTS-GLI-01532-000,01532,000,15,TCGA-LGG,183.843,val
+BraTS-GLI-01533-000,01533,000,15,TCGA-LGG,361.783,train
+BraTS-GLI-01534-000,01534,000,15,TCGA-LGG,62.935,train
+BraTS-GLI-01535-000,01535,000,15,TCGA-LGG,53.625,train
+BraTS-GLI-01536-000,01536,000,15,TCGA-LGG,49.858,train
+BraTS-GLI-01537-000,01537,000,4,Private Collection,194.482,test_internal
+BraTS-GLI-01610-000,01610,000,18,Private Collection,19.259,test_external
+BraTS-GLI-01657-000,01657,000,4,Private Collection,135.309,train
+BraTS-GLI-01658-000,01658,000,4,Private Collection,166.389,val
+BraTS-GLI-01659-000,01659,000,4,Private Collection,145.847,train
+BraTS-GLI-01660-000,01660,000,4,Private Collection,99.177,test_internal
+BraTS-GLI-01661-000,01661,000,4,Private Collection,147.014,train
+BraTS-GLI-01662-000,01662,000,4,Private Collection,94.116,train
+BraTS-GLI-01663-000,01663,000,15,TCGA-LGG,56.445,val
+BraTS-GLI-01664-000,01664,000,15,TCGA-LGG,188.686,train
+BraTS-GLI-01665-000,01665,000,15,TCGA-LGG,151.508,train
+BraTS-GLI-01666-000,01666,000,15,TCGA-LGG,135.746,train

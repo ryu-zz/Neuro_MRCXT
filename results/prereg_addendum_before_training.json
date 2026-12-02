@@ -1,0 +1,9 @@
+{
+  "type": "pre-training preregistration addendum",
+  "created": "2026-11-30 06:44:54",
+  "original_prereg_sha256": "fdd1a777db8e7ee59a4a7df5ceebeada33465b72d36660b34daaa252cab3a2a7",
+  "rule": "All 95% confidence intervals will use patient-clustered bootstrap, not case bootstrap.",
+  "reason": "118 patients have two scans (-000/-001), all in external site 18; scans from one patient are not statistically independent.",
+  "changes_to_split_or_metrics": "none",
+  "model_training_started": false
+}

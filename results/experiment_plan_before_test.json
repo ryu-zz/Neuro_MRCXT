@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "created": "2026-11-30 08:20:10",
+  "status": "registered before any test-set evaluation",
+  "evidence_from_validation": {
+    "ET_lt_1mL_n": 8,
+    "ET_lt_1mL_mean_Dice": 0.011,
+    "ET_1_10mL_n": 30,
+    "ET_1_10mL_mean_Dice": 0.646,
+    "ET_ge_10mL_n": 89,
+    "ET_ge_10mL_mean_Dice": 0.858,
+    "WT_lt_25mL_n": 8,
+    "WT_lt_25mL_mean_Dice": 0.732
+  },
+  "experiments": [
+    {
+      "id": "E0",
+      "model": "custom 3D U-Net",
+      "loss": "0.5 BCE + 0.5 Soft Dice",
+      "status": "completed baseline"
+    },
+    {
+      "id": "E1",
+      "model": "same custom 3D U-Net",
+      "loss": "0.5 BCE + 0.5 Focal Tversky (alpha FP=0.3, beta FN=0.7, gamma=0.75)",
+      "changes": "loss only"
+    },
+    {
+      "id": "E2",
+      "model": "MONAI SegResNet, init_filters=16",
+      "loss": "0.5 BCE + 0.5 Soft Dice",
+      "changes": "architecture only"
+    }
+  ],
+  "common": {
+    "same_split": true,
+    "same_preprocessing": true,
+    "same_patch_sampling": true,
+    "epochs": 30,
+    "patches_per_epoch": 300,
+    "seed": 42,
+    "selection_data": "validation only"
+  },
+  "selection_rule": {
+    "primary": "mean validation Dice over WT/TC/ET",
+    "minimum_improvement_over_E0": 0.01,
+    "safety": "no individual region may drop by more than 0.02",
+    "tie": "if difference <0.005 choose faster/simpler model",
+    "secondary": [
+      "ET Dice by volume bin",
+      "small WT Dice",
+      "inference time"
+    ]
+  },
+  "after_selection": "train selected configuration with seeds 42,43,44; test sets remain unopened until final ensemble/configuration is fixed"
+}

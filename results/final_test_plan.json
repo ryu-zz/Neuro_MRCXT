@@ -1,0 +1,35 @@
+{
+  "created": "2026-11-30 10:24:51",
+  "status": "locked before first test inference",
+  "final_segmentation": "SegResNet seed 43, threshold 0.5, nested ET subset TC subset WT",
+  "uncertainty": "1 - mean pairwise Dice among seed 42/43/44 masks",
+  "checkpoints_sha256": {
+    "42": "5c5cf64b71a7ba349e398d8b29e11ca778ca9d6f23bb457fed187d03b59d8d9c",
+    "43": "54a3f1ba621799d851c16c7190d589e00b919747739df96daa3d04ede5059661",
+    "44": "35ee8152e0f188731e78220b5454115e676a66f16ba44db03d86ca09ce7dde4f"
+  },
+  "failure_definition": "mean(WT,TC,ET Dice) < 0.7",
+  "lesion_metric": {
+    "region": "WT",
+    "merge": "binary dilation 5 mm then connected components",
+    "minimum_volume_ml": 1.0,
+    "match": "predicted and true merged lesions matched greedily by highest IoU; match if IoU >= 0.10"
+  },
+  "volume_metric": {
+    "unit": "mL",
+    "absolute_error": "all cases",
+    "relative_error": "only true volume > 0",
+    "empty_ET": "report false-positive ET volume separately"
+  },
+  "inference_time": {
+    "segmentation": "seed 43",
+    "review_uncertainty": "three-model ensemble",
+    "end_to_end": "raw NIfTI load + crop + normalize + inference + uncrop on fixed first 20 internal-test cases"
+  },
+  "confidence_intervals": "patient-clustered bootstrap, 10000 resamples, 95% percentile CI",
+  "test_sets": [
+    "test_internal",
+    "test_external"
+  ],
+  "test_policy": "single locked evaluation; interrupted run may resume without changing code/checkpoints"
+}

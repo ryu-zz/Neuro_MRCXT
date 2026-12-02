@@ -1,0 +1,9 @@
+{
+  "status": "사후 탐색 (post-hoc). 공식 시험 결과 아님",
+  "model": "models/segresnet_e500_seed43/best.pt",
+  "model_sha256": "a8ca3f446c8041354b5cf5625641d02dbe5c5d0ace587e74df416c4892005df9",
+  "method": "08과 같은 지표·규칙. threshold 0.5, ET ⊂ TC ⊂ WT, sliding window 96³ overlap 0.25",
+  "comparison": "같은 시험 케이스에서 공식 모델(seed 43, 30 epoch)과 사례별 차이, 환자 단위 paired bootstrap",
+  "official_files_untouched": true,
+  "created": "2026-12-01 08:52:05"
+}

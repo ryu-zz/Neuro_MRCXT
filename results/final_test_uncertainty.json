@@ -1,0 +1,14 @@
+{
+  "test_external": {
+    "failures": 44,
+    "failure_AUROC": 0.9371301775147929,
+    "AURC": 0.0729728393008482,
+    "top20_capture": 0.7954545454545454
+  },
+  "test_internal": {
+    "failures": 18,
+    "failure_AUROC": 0.9750254841997961,
+    "AURC": 0.08356845474770146,
+    "top20_capture": 0.9444444444444444
+  }
+}
