@@ -3,10 +3,16 @@
 입력 조건: T1, T1 Gd, T2, FLAIR NIfTI. 두개골 제거·서로 정합된 같은 격자(BraTS 형식, 1 mm 권장).
 노트북 04·08·09·12·13과 같은 규칙을 쓴다.
 """
+import gzip
+import io
 import json
+import os
 import shutil
 import subprocess
+import tarfile
 import time
+import uuid
+import zipfile
 from pathlib import Path
 
 import nibabel as nib
@@ -50,6 +56,46 @@ OAR = [("뇌간", [1]), ("뇌실", [4]), ("시삭", [17, 18]), ("심부 회백�
 REG_KO = {"WT": "전체 종양 경계", "TC": "종양 중심", "ET": "조영증강"}
 
 _MODELS = {}
+
+# 종양 분할·불확실 영역·AI CT를 어디서 돌릴지. "endpoint"(기본): S3 + SageMaker 비동기 엔드포인트, "local": 이 서버 GPU
+MODE = os.environ.get("NMX_MODE", "endpoint")
+ENDPOINT = os.environ.get("NMX_ENDPOINT", "neuro-mrxct-async")
+BUCKET = os.environ.get("NMX_BUCKET", "sagemaker-neuro-mrxct-755905325544")
+PREFIX = "neuro-mrxct"
+REGION = "ap-northeast-2"
+
+
+def run_endpoint(case_id, d, progress, timeout=1200):
+    """MR 4종을 S3에 올리고 비동기 엔드포인트를 불러 결과 zip을 받는다. 결과 NIfTI는 d에 저장."""
+    import boto3
+    s3, rt = boto3.client("s3", region_name=REGION), boto3.client("sagemaker-runtime", region_name=REGION)
+    job = f"{case_id}-{time.strftime('%Y%m%d-%H%M%S')}-{uuid.uuid4().hex[:6]}"
+    buf = io.BytesIO()
+    with tarfile.open(fileobj=buf, mode="w") as tf:
+        for k in SEQ:
+            tf.add(d / f"{k}.nii.gz", arcname=f"{k}.nii.gz")
+    key = f"{PREFIX}/input/{job}.tar"; s3.put_object(Bucket=BUCKET, Key=key, Body=buf.getvalue())
+    r = rt.invoke_endpoint_async(EndpointName=ENDPOINT, InputLocation=f"s3://{BUCKET}/{key}", ContentType="application/x-tar",
+                                 Accept="application/zip", InvocationTimeoutSeconds=1200)
+    out, fail = r["OutputLocation"], r.get("FailureLocation")
+    def head(uri):
+        b, k = uri.replace("s3://", "").split("/", 1)
+        try: s3.head_object(Bucket=b, Key=k); return b, k
+        except s3.exceptions.ClientError: return None
+    t0 = time.time()
+    while time.time() - t0 < timeout:
+        if head(out):
+            b, k = head(out); z = zipfile.ZipFile(io.BytesIO(s3.get_object(Bucket=b, Key=k)["Body"].read()))
+            for n in ["tumor_ai", "uncertain", "sct"]:
+                (d / f"{n}.nii.gz").write_bytes(z.read(f"{n}.nii.gz"))
+            res = json.loads(z.read("result.json")); res["s3_input"] = f"s3://{BUCKET}/{key}"; res["s3_output"] = out
+            return res
+        if fail and head(fail):
+            b, k = head(fail); raise RuntimeError("엔드포인트 오류: " + s3.get_object(Bucket=b, Key=k)["Body"].read().decode()[:500])
+        waited = int(time.time() - t0)
+        progress(2, f"SageMaker 엔드포인트 분석 중 ({waited}초" + (", 서버 켜는 중일 수 있음)" if waited > 30 else ")"))
+        time.sleep(3)
+    raise TimeoutError("엔드포인트 응답 시간 초과")
 
 
 def _segresnet(cin, cout):
@@ -199,25 +245,34 @@ def process(case_id, paths, progress):
         else: nib.save(imgs[k], d / f"{k}.nii.gz")
     aff = ref.affine
 
-    progress(1, "z-score 정규화")
-    img, sl = preprocess(vols); x = torch.from_numpy(img.astype(np.float32))[None].to(DEV)
-    def uncrop(a, fill=0):
-        full = np.full(shape, fill, a.dtype); full[sl] = a; return full
+    deploy = None
+    if MODE == "endpoint":
+        progress(1, "S3에 올리고 SageMaker 엔드포인트 호출")
+        deploy = run_endpoint(case_id, d, progress)
+        progress(4, "엔드포인트 결과 받음")
+        ai = np.asanyarray(nib.load(d / "tumor_ai.nii.gz").dataobj).astype(np.uint8)
+        agree, unc, disagree_ml = deploy["agree"], float(deploy["uncertainty"]), deploy["disagree_ml"]
+    else:
+        progress(1, "z-score 정규화")
+        img, sl = preprocess(vols); x = torch.from_numpy(img.astype(np.float32))[None].to(DEV)
+        def uncrop(a, fill=0):
+            full = np.full(shape, fill, a.dtype); full[sl] = a; return full
 
-    progress(2, "SegResNet 500 epoch")
-    pred = nested(infer(models()["seg"], x)); ai = uncrop(labelmap(pred)); nib.save(nib.Nifti1Image(ai, aff), d / "tumor_ai.nii.gz")
+        progress(2, "SegResNet 500 epoch")
+        pred = nested(infer(models()["seg"], x)); ai = uncrop(labelmap(pred)); nib.save(nib.Nifti1Image(ai, aff), d / "tumor_ai.nii.gz")
 
-    progress(3, "모델 3개 비교")
-    P = np.stack([nested(infer(m, x)) for m in models()["ens"]])
-    ds = [dice3(P[i], P[j]) for i in range(3) for j in range(i + 1, 3)]; agree_v = np.mean(ds, 0)
-    dis = P.any(0) & ~P.all(0); ulab = np.zeros(dis.shape[1:], np.uint8)
-    for k in range(3): ulab[dis[k]] = k + 1
-    nib.save(nib.Nifti1Image(uncrop(ulab), aff), d / "uncertain.nii.gz")
-    agree = {k: float(agree_v[i]) for i, k in enumerate(["WT", "TC", "ET"])}; unc = 1 - float(agree_v.mean())
-    del x; torch.cuda.empty_cache()
+        progress(3, "모델 3개 비교")
+        P = np.stack([nested(infer(m, x)) for m in models()["ens"]])
+        ds = [dice3(P[i], P[j]) for i in range(3) for j in range(i + 1, 3)]; agree_v = np.mean(ds, 0)
+        dis = P.any(0) & ~P.all(0); ulab = np.zeros(dis.shape[1:], np.uint8)
+        for k in range(3): ulab[dis[k]] = k + 1
+        nib.save(nib.Nifti1Image(uncrop(ulab), aff), d / "uncertain.nii.gz")
+        agree = {k: float(agree_v[i]) for i, k in enumerate(["WT", "TC", "ET"])}; unc = 1 - float(agree_v.mean())
+        disagree_ml = {k: round(float(dis[i].sum()) / 1000, 1) for i, k in enumerate(["WT", "TC", "ET"])}
+        del x; torch.cuda.empty_cache()
 
-    progress(4, "조영 T1 → CT")
-    nib.save(nib.Nifti1Image(make_sct(vols), aff), d / "sct.nii.gz")
+        progress(4, "조영 T1 → CT")
+        nib.save(nib.Nifti1Image(make_sct(vols), aff), d / "sct.nii.gz")
 
     progress(5, "FastSurfer + HypVINN (1~2분)")
     anat_ok = True
@@ -293,10 +348,12 @@ def process(case_id, paths, progress):
                      "n_lesions": None, "volumes_ml": tml, "necrosis_ratio": round(tml["NCR"] / tml["TC"], 3) if tml["TC"] > 0 else None,
                      "et_axial": et_axial, "nearby": nearby if anat_ok else [], "margins": margins, "margin_file": "margin.nii.gz",
                      "uncertainty": {"file": "uncertain.nii.gz", "agree": agree, "lowest": low, "lowest_ko": REG_KO[low],
-                                     "disagree_ml": {k: round(float(dis[i].sum()) / 1000, 1) for i, k in enumerate(["WT", "TC", "ET"])},
+                                     "disagree_ml": disagree_ml,
                                      "flag": unc >= thr, "basis": "seed 42·43·44 (30 epoch) 모델 3개"},
                      "basis": "AI 분할(SegResNet 500 epoch) + FastSurfer·HypVINN 구조물 지도"},
         "spacing_mm": [float(z) for z in zooms], "processing_seconds": round(time.time() - t_all, 1),
+        "inference": ({"where": "SageMaker 비동기 엔드포인트", "endpoint": ENDPOINT, "seconds": deploy["seconds"],
+                       "s3_input": deploy["s3_input"], "s3_output": deploy["s3_output"]} if deploy else {"where": "Studio GPU (local)"}),
     }
     case["clinical"]["n_lesions"] = len(case["lesions"]["ai"])
     (d / "case.json").write_text(json.dumps(clean(case), ensure_ascii=False, indent=1))
