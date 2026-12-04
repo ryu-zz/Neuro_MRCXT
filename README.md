@@ -6,9 +6,16 @@ MR 4개 시리즈를 올리면 뇌종양을 3개 영역(WT·TC·ET)으로 분할
 
 > 연구·포트폴리오용 데모이며 진단에 쓰지 않습니다. 의료기기 허가를 받지 않았습니다.
 
+## 시연 영상
+
+[![Neuro MRXCT 시연](docs/demo/neuro_mrxct_demo.gif)](docs/demo/neuro_mrxct_demo.mp4)
+
+위 그림은 앞부분 12초입니다. 전체 영상(81초)은 [docs/demo/neuro_mrxct_demo.mp4](docs/demo/neuro_mrxct_demo.mp4)에서 볼 수 있습니다.
+
 ![MR 화면](docs/images/viewer_mr.png)
 
 ## 목차
+- [시연 영상](#시연-영상)
 
 - [배경](#배경)
 - [주요 기능](#주요-기능)
