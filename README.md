@@ -30,6 +30,7 @@
 - [주요 기능](#주요-기능)
 - [결과](#결과)
 - [구성](#구성)
+- [AWS 구성](#aws-구성)
 - [평가 원칙](#평가-원칙)
 - [노트북 순서](#노트북-순서)
 - [실행 방법](#실행-방법)
@@ -158,10 +159,10 @@ BraTS 2023 GLI (1,251명) ─ 전처리 ─ SegResNet 학습 ─ 공식 시험
 SynthRAD2023 (MR·CT 120명) ─ HD-BET 두개골 제거 ─ sCT 모델 학습 ─ 외부 시험
 FastSurfer + HypVINN (사전학습 모델) ─ 해부 구조 18개 분할
 
-[웹 플랫폼: SageMaker Studio 내 FastAPI 서버]
-MR 4개 업로드 → 종양 분할 → 불확실성 분석(모델 3개) → sCT 생성
+[웹 플랫폼: SageMaker Studio 내 FastAPI 서버 + S3 · SageMaker 비동기 엔드포인트]
+MR 4개 업로드 → S3 → 엔드포인트: 종양 분할 · 불확실성 분석(모델 3개) · sCT 생성
                                                         ↓
-                                      해부 구조 분할 → 거리·부피 계측
+                         (Studio) 해부 구조 분할 → 거리·부피 계측
                                                         ↓
                          NiiVue 뷰어 (MPR 4분할 · 3D · Fusion)
 ```
@@ -171,8 +172,94 @@ MR 4개 업로드 → 종양 분할 → 불확실성 분석(모델 3개) → sCT
 | `notebooks/` | 00~14번 실험 및 실행 결과가 포함된 노트북 |
 | `app/` | 업로드 서버(`server.py`)와 분석 파이프라인(`pipeline.py`) |
 | `web_viewer/` | 뷰어 화면(`index.html`, `style.css`, `app.js`) |
+| `deploy/` | SageMaker 비동기 엔드포인트 추론 코드와 배포·자동 확장·호출 스크립트 |
 | `results/` | 사전 등록 파일, 시험 결과, 실험 비교표 |
 | `docs/images/` | 플랫폼 화면 캡처 및 결과 비교 이미지 |
+
+## AWS 구성
+
+학습부터 추론 배포까지 AWS 안에서 진행했습니다.  
+학습과 평가는 SageMaker Studio GPU 노트북에서 하고, AI 추론(종양 분할 · 불확실성 분석 · sCT 생성)은 **S3 + SageMaker 비동기 엔드포인트**로 배포했습니다.
+
+```mermaid
+flowchart LR
+    U["의료진 브라우저<br/>(Studio 로그인)"] -->|MR 4종 업로드| S["SageMaker Studio<br/>FastAPI 서버 + NiiVue<br/>FastSurfer 해부 구조 분할"]
+    S -->|"① tar 업로드"| I[("S3<br/>input/")]
+    S -->|"② invoke_endpoint_async"| E["SageMaker 비동기 엔드포인트<br/>neuro-mrxct-async<br/>ml.g4dn.xlarge (T4)"]
+    I -->|"③ 입력 읽기"| E
+    E -->|"④ 결과 zip 저장"| O[("S3<br/>async-output/")]
+    O -->|"⑤ 결과 받기"| S
+    S --> U
+    T["학습 노트북<br/>Studio GPU"] -->|model.tar.gz| M[("S3<br/>model/")]
+    M --> E
+```
+
+### 사용한 서비스
+
+| 서비스 | 역할 |
+|---|---|
+| **SageMaker Studio** | 데이터 전처리, 모델 학습·평가 노트북 실행 (ml.g4dn.xlarge → ml.g5.xlarge), FastAPI 서버와 FastSurfer 실행 |
+| **Amazon S3** | 업로드한 MRI(`input/`), 모델 패키지(`model/`, 87 MB), 추론 결과(`async-output/`) 저장. 비공개 버킷 |
+| **SageMaker 비동기 엔드포인트** | `neuro-mrxct-async`, ml.g4dn.xlarge. 종양 분할(500 epoch) · 모델 3개 불일치 · sCT · 치료 마진 계산 |
+| **Application Auto Scaling + CloudWatch** | 대기 요청 수로 인스턴스를 0~1대 사이에서 조절. 0대일 때 요청이 들어오면 경보로 1대를 켬 |
+| **IAM** | SageMaker 실행 역할로 S3와 엔드포인트에 접근 |
+
+### 왜 비동기 엔드포인트인가
+
+- MR 4종을 묶으면 한 건이 약 10 MB이고, 해부 구조 분할까지 하면 2분 가까이 걸립니다. 바로 응답해야 하는 일반 엔드포인트는 요청 크기와 응답 시간 제한에 걸릴 수 있어, 입력과 결과를 S3로 주고받는 비동기 방식을 골랐습니다.
+- 요청이 없으면 인스턴스가 **0대**로 줄어 GPU 요금이 나오지 않습니다. 대신 0대에서 첫 요청은 인스턴스가 켜지는 몇 분이 더 걸립니다.
+- 추론 자체는 5초 정도라 A10G 대신 더 저렴한 T4(ml.g4dn.xlarge)를 사용했습니다.
+
+### 컨테이너
+
+이미지를 직접 빌드하지 않고 AWS PyTorch 추론 이미지(`pytorch-inference:2.5.1-gpu-py311`)에 추론 코드와 가중치를 넣었습니다.
+
+```text
+model.tar.gz
+├── seg_e500_seed43.pt     # 종양 분할 (500 epoch)
+├── seg_seed42.pt          # 불확실성 분석용 3개 (30 epoch)
+├── seg_seed43.pt
+├── seg_seed44.pt
+├── sct.pt                 # MRI → CT
+└── code/
+    ├── inference.py       # model_fn · input_fn · predict_fn · output_fn
+    └── requirements.txt   # monai, nibabel, scikit-image
+```
+
+- 입력: MR 4종(`t1n`, `t1c`, `t2w`, `t2f`)을 묶은 tar
+- 출력: `tumor_ai.nii.gz` · `uncertain.nii.gz` · `sct.nii.gz` · `margin.nii.gz` · `result.json`이 든 zip
+
+### 처리 시간 (데모 환자 1건)
+
+| 구간 | 시간 |
+|---|---|
+| 엔드포인트 안 추론 (분할 · 불일치 · sCT) | 4.7~5.4초 |
+| 요청부터 결과 수신까지 (인스턴스가 켜져 있을 때) | 약 10초 |
+| 업로드 전체 (엔드포인트 사용, FastSurfer 포함) | 128.5초 |
+
+엔드포인트 결과는 Studio에서 직접 실행한 결과와 종양 · 불확실 영역 · sCT 모두 **복셀 단위로 100% 같았습니다**.
+
+### 배포 방법
+
+```bash
+# SageMaker Studio 터미널 또는 노트북에서
+python deploy/deploy_async.py     # model.tar.gz 생성 → S3 업로드 → Model · EndpointConfig · Endpoint 생성
+python deploy/autoscale_zero.py   # 0~1대 자동 확장 설정
+python deploy/invoke_async.py <MR 4종 폴더> <결과 폴더>   # 단독 호출 시험
+```
+
+업로드 서버(`app/pipeline.py`)는 기본값으로 엔드포인트를 사용합니다. 엔드포인트 없이 Studio GPU에서 직접 실행하려면 `NMX_MODE=local`로 설정합니다.
+
+```bash
+# 끄기 (GPU 요금 정지)
+aws sagemaker delete-endpoint --endpoint-name neuro-mrxct-async --region ap-northeast-2
+```
+
+### 보안과 한계
+
+- S3 버킷은 공개하지 않았고, 화면은 Studio에 로그인한 사용자만 쓸 수 있는 내부용입니다. 환자 영상을 다루기 때문에 주소만 알면 누구나 접속하는 형태로 열지 않았습니다.
+- 교육용 계정에 CloudFront · API Gateway 권한이 없어 외부 공개 주소는 만들지 않았습니다. 로그인(Cognito 등)을 붙인 뒤 화면을 공개하는 것이 다음 단계입니다.
+- 해부 구조 분할(FastSurfer)은 설치가 무거워 엔드포인트에 넣지 않고 Studio GPU에서 실행합니다. 전용 컨테이너로 만들어 함께 올리는 것이 다음 단계입니다.
 
 ## 평가 원칙
 
