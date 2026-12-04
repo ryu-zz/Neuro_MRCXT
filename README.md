@@ -1,4 +1,4 @@
-# Neuro MRXCT
+# 🧠 Neuro MRXCT 🧠
 
 **MR·CT 통합 3D 뇌종양 분할 플랫폼**
 
